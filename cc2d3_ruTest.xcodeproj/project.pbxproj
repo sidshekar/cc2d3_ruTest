@@ -1,0 +1,1946 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8D3660BF19B2F5E8002F7898 /* CustomSprite.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D3660BE19B2F5E8002F7898 /* CustomSprite.m */; };
+		8D5327A919B2EC88002A8D8A /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327A819B2EC88002A8D8A /* QuartzCore.framework */; };
+		8D5327AB19B2EC88002A8D8A /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327AA19B2EC88002A8D8A /* OpenGLES.framework */; };
+		8D5327AD19B2EC88002A8D8A /* OpenAL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327AC19B2EC88002A8D8A /* OpenAL.framework */; };
+		8D5327AF19B2EC88002A8D8A /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327AE19B2EC88002A8D8A /* AudioToolbox.framework */; };
+		8D5327B119B2EC88002A8D8A /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327B019B2EC88002A8D8A /* AVFoundation.framework */; };
+		8D5327B319B2EC88002A8D8A /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327B219B2EC88002A8D8A /* UIKit.framework */; };
+		8D5327B519B2EC88002A8D8A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327B419B2EC88002A8D8A /* Foundation.framework */; };
+		8D5327B719B2EC88002A8D8A /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327B619B2EC88002A8D8A /* CoreGraphics.framework */; };
+		8D5327B919B2EC88002A8D8A /* CoreText.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327B819B2EC88002A8D8A /* CoreText.framework */; };
+		8D5327BB19B2EC88002A8D8A /* GLKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327BA19B2EC88002A8D8A /* GLKit.framework */; };
+		8D5327C119B2EC88002A8D8A /* libObjectiveChipmunk.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D5327BE19B2EC88002A8D8A /* libObjectiveChipmunk.a */; };
+		8D5327C519B2EC88002A8D8A /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327C419B2EC88002A8D8A /* Default.png */; };
+		8D5327C719B2EC88002A8D8A /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327C619B2EC88002A8D8A /* Default@2x.png */; };
+		8D5327C919B2EC88002A8D8A /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327C819B2EC88002A8D8A /* Default-568h@2x.png */; };
+		8D5327CB19B2EC88002A8D8A /* Default-Landscape~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327CA19B2EC88002A8D8A /* Default-Landscape~ipad.png */; };
+		8D5327CE19B2EC88002A8D8A /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327CD19B2EC88002A8D8A /* Icon.png */; };
+		8D5327D019B2EC88002A8D8A /* Icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327CF19B2EC88002A8D8A /* Icon@2x.png */; };
+		8D5327D219B2EC88002A8D8A /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327D119B2EC88002A8D8A /* Icon-72.png */; };
+		8D5327D419B2EC88002A8D8A /* Icon-72@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327D319B2EC88002A8D8A /* Icon-72@2x.png */; };
+		8D5327D619B2EC88002A8D8A /* Icon-76.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327D519B2EC88002A8D8A /* Icon-76.png */; };
+		8D5327D819B2EC88002A8D8A /* Icon-76@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327D719B2EC88002A8D8A /* Icon-76@2x.png */; };
+		8D5327DA19B2EC88002A8D8A /* Icon-120.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327D919B2EC88002A8D8A /* Icon-120.png */; };
+		8D5327DC19B2EC88002A8D8A /* Icon-iPad-Spotlight-iOS7@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327DB19B2EC88002A8D8A /* Icon-iPad-Spotlight-iOS7@2x.png */; };
+		8D5327DE19B2EC88002A8D8A /* Icon-Small-50.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327DD19B2EC88002A8D8A /* Icon-Small-50.png */; };
+		8D5327E019B2EC88002A8D8A /* Icon-Small.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327DF19B2EC88002A8D8A /* Icon-Small.png */; };
+		8D5327E219B2EC88002A8D8A /* Icon-Small@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327E119B2EC88002A8D8A /* Icon-Small@2x.png */; };
+		8D5327E419B2EC88002A8D8A /* Icon-Spotlight-iOS7.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327E319B2EC88002A8D8A /* Icon-Spotlight-iOS7.png */; };
+		8D5327E619B2EC88002A8D8A /* Icon-Spotlight-iOS7@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327E519B2EC88002A8D8A /* Icon-Spotlight-iOS7@2x.png */; };
+		8D5327E919B2EC88002A8D8A /* iTunesArtwork in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327E819B2EC88002A8D8A /* iTunesArtwork */; };
+		8D5327EB19B2EC88002A8D8A /* iTunesArtwork@2x in Resources */ = {isa = PBXBuildFile; fileRef = 8D5327EA19B2EC88002A8D8A /* iTunesArtwork@2x */; };
+		8D5327FD19B2EC88002A8D8A /* CCEffect.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5327FC19B2EC88002A8D8A /* CCEffect.m */; };
+		8D5327FF19B2EC88002A8D8A /* CCEffectBrightness.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5327FE19B2EC88002A8D8A /* CCEffectBrightness.m */; };
+		8D53280119B2EC88002A8D8A /* CCEffectContrast.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280019B2EC88002A8D8A /* CCEffectContrast.m */; };
+		8D53280319B2EC88002A8D8A /* CCEffectColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280219B2EC88002A8D8A /* CCEffectColor.m */; };
+		8D53280519B2EC88002A8D8A /* CCEffectColorPulse.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280419B2EC88002A8D8A /* CCEffectColorPulse.m */; };
+		8D53280719B2EC88002A8D8A /* CCEffectGlow.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280619B2EC88002A8D8A /* CCEffectGlow.m */; };
+		8D53280919B2EC88002A8D8A /* CCEffectPixellate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280819B2EC88002A8D8A /* CCEffectPixellate.m */; };
+		8D53280B19B2EC88002A8D8A /* CCEffectNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280A19B2EC88002A8D8A /* CCEffectNode.m */; };
+		8D53280D19B2EC88002A8D8A /* CCEffectStack.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280C19B2EC88002A8D8A /* CCEffectStack.m */; };
+		8D53280F19B2EC88002A8D8A /* CCEffectTexture.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53280E19B2EC88002A8D8A /* CCEffectTexture.m */; };
+		8D53281419B2EC88002A8D8A /* CCRenderer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53281319B2EC88002A8D8A /* CCRenderer.m */; };
+		8D53281819B2EC88002A8D8A /* CCShader.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53281719B2EC88002A8D8A /* CCShader.m */; };
+		8D53281C19B2EC88002A8D8A /* CCCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53281B19B2EC88002A8D8A /* CCCache.m */; };
+		8D53282019B2EC88002A8D8A /* CCAction.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53281F19B2EC88002A8D8A /* CCAction.m */; };
+		8D53282319B2EC88002A8D8A /* CCActionCatmullRom.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53282219B2EC88002A8D8A /* CCActionCatmullRom.m */; };
+		8D53282619B2EC88002A8D8A /* CCActionEase.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53282519B2EC88002A8D8A /* CCActionEase.m */; };
+		8D53282919B2EC88002A8D8A /* CCActionInstant.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53282819B2EC88002A8D8A /* CCActionInstant.m */; };
+		8D53282C19B2EC88002A8D8A /* CCActionInterval.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53282B19B2EC88002A8D8A /* CCActionInterval.m */; };
+		8D53283019B2EC88002A8D8A /* CCActionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53282F19B2EC88002A8D8A /* CCActionManager.m */; };
+		8D53283319B2EC88002A8D8A /* CCActionProgressTimer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53283219B2EC88002A8D8A /* CCActionProgressTimer.m */; };
+		8D53283619B2EC88002A8D8A /* CCActionTween.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53283519B2EC88002A8D8A /* CCActionTween.m */; };
+		8D53283A19B2EC88002A8D8A /* CCAnimation.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53283919B2EC88002A8D8A /* CCAnimation.m */; };
+		8D53283D19B2EC88002A8D8A /* CCAnimationCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53283C19B2EC88002A8D8A /* CCAnimationCache.m */; };
+		8D53284019B2EC88002A8D8A /* CCClippingNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53283F19B2EC88002A8D8A /* CCClippingNode.m */; };
+		8D53284419B2EC88002A8D8A /* CCConfiguration.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53284319B2EC88002A8D8A /* CCConfiguration.m */; };
+		8D53284819B2EC88002A8D8A /* CCDirector.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53284719B2EC88002A8D8A /* CCDirector.m */; };
+		8D53284C19B2EC88002A8D8A /* CCDrawNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53284B19B2EC88002A8D8A /* CCDrawNode.m */; };
+		8D53284F19B2EC88002A8D8A /* ccFPSImages.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53284E19B2EC88002A8D8A /* ccFPSImages.m */; };
+		8D53285419B2EC89002A8D8A /* CCLabelBMFont.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53285319B2EC89002A8D8A /* CCLabelBMFont.m */; };
+		8D53285719B2EC89002A8D8A /* CCLabelTTF.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53285619B2EC89002A8D8A /* CCLabelTTF.m */; };
+		8D53285A19B2EC89002A8D8A /* CCNodeColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53285919B2EC89002A8D8A /* CCNodeColor.m */; };
+		8D53285E19B2EC89002A8D8A /* CCLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53285D19B2EC89002A8D8A /* CCLayout.m */; };
+		8D53286119B2EC89002A8D8A /* CCLayoutBox.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53286019B2EC89002A8D8A /* CCLayoutBox.m */; };
+		8D53286519B2EC89002A8D8A /* CCMotionStreak.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53286419B2EC89002A8D8A /* CCMotionStreak.m */; };
+		8D53286A19B2EC89002A8D8A /* CCNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53286919B2EC89002A8D8A /* CCNode.m */; };
+		8D53286D19B2EC89002A8D8A /* CCNode+Debug.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53286C19B2EC89002A8D8A /* CCNode+Debug.m */; };
+		8D53287119B2EC89002A8D8A /* CCParallaxNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53287019B2EC89002A8D8A /* CCParallaxNode.m */; };
+		8D53287519B2EC89002A8D8A /* CCParticleBatchNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53287419B2EC89002A8D8A /* CCParticleBatchNode.m */; };
+		8D53287819B2EC89002A8D8A /* CCParticleExamples.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53287719B2EC89002A8D8A /* CCParticleExamples.m */; };
+		8D53287C19B2EC89002A8D8A /* CCParticleSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53287B19B2EC89002A8D8A /* CCParticleSystem.m */; };
+		8D53288019B2EC89002A8D8A /* CCParticleSystemBase.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53287F19B2EC89002A8D8A /* CCParticleSystemBase.m */; };
+		8D53288519B2EC89002A8D8A /* CCPhysicsBody.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53288419B2EC89002A8D8A /* CCPhysicsBody.m */; };
+		8D53288819B2EC89002A8D8A /* CCPhysicsJoint.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53288719B2EC89002A8D8A /* CCPhysicsJoint.m */; };
+		8D53288B19B2EC89002A8D8A /* CCPhysicsNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53288A19B2EC89002A8D8A /* CCPhysicsNode.m */; };
+		8D53288E19B2EC89002A8D8A /* CCPhysicsShape.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53288D19B2EC89002A8D8A /* CCPhysicsShape.m */; };
+		8D53289219B2EC89002A8D8A /* CCProgressNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53289119B2EC89002A8D8A /* CCProgressNode.m */; };
+		8D53289719B2EC89002A8D8A /* CCRenderTexture.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53289619B2EC89002A8D8A /* CCRenderTexture.m */; };
+		8D53289B19B2EC89002A8D8A /* CCResponder.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53289A19B2EC89002A8D8A /* CCResponder.m */; };
+		8D53289E19B2EC89002A8D8A /* CCResponderManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53289D19B2EC89002A8D8A /* CCResponderManager.m */; };
+		8D5328A219B2EC89002A8D8A /* CCScene.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328A119B2EC89002A8D8A /* CCScene.m */; };
+		8D5328A519B2EC89002A8D8A /* CCScheduler.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328A419B2EC89002A8D8A /* CCScheduler.m */; };
+		8D5328A919B2EC89002A8D8A /* CCSprite.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328A819B2EC89002A8D8A /* CCSprite.m */; };
+		8D5328AC19B2EC89002A8D8A /* CCSprite9Slice.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328AB19B2EC89002A8D8A /* CCSprite9Slice.m */; };
+		8D5328AF19B2EC89002A8D8A /* CCSpriteBatchNode.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328AE19B2EC89002A8D8A /* CCSpriteBatchNode.m */; };
+		8D5328B219B2EC89002A8D8A /* CCSpriteFrame.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328B119B2EC89002A8D8A /* CCSpriteFrame.m */; };
+		8D5328B519B2EC89002A8D8A /* CCSpriteFrameCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328B419B2EC89002A8D8A /* CCSpriteFrameCache.m */; };
+		8D5328BA19B2EC89002A8D8A /* CCTexture.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328B919B2EC89002A8D8A /* CCTexture.m */; };
+		8D5328BD19B2EC89002A8D8A /* CCTextureCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328BC19B2EC89002A8D8A /* CCTextureCache.m */; };
+		8D5328C019B2EC89002A8D8A /* CCTexturePVR.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328BF19B2EC89002A8D8A /* CCTexturePVR.m */; };
+		8D5328C319B2EC89002A8D8A /* CCTiledMap.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328C219B2EC89002A8D8A /* CCTiledMap.m */; };
+		8D5328C719B2EC89002A8D8A /* CCTiledMapLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328C619B2EC89002A8D8A /* CCTiledMapLayer.m */; };
+		8D5328CA19B2EC89002A8D8A /* CCTiledMapObjectGroup.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328C919B2EC89002A8D8A /* CCTiledMapObjectGroup.m */; };
+		8D5328CD19B2EC89002A8D8A /* CCTMXXMLParser.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328CC19B2EC89002A8D8A /* CCTMXXMLParser.m */; };
+		8D5328D019B2EC89002A8D8A /* CCTransition.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328CF19B2EC89002A8D8A /* CCTransition.m */; };
+		8D5328D419B2EC89002A8D8A /* cocos2d.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328D319B2EC89002A8D8A /* cocos2d.m */; };
+		8D5328DB19B2EC89002A8D8A /* CCDirectorIOS.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328DA19B2EC89002A8D8A /* CCDirectorIOS.m */; };
+		8D5328DE19B2EC89002A8D8A /* CCES2Renderer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328DD19B2EC89002A8D8A /* CCES2Renderer.m */; };
+		8D5328E219B2EC89002A8D8A /* CCGLView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328E119B2EC89002A8D8A /* CCGLView.m */; };
+		8D5328E519B2EC89002A8D8A /* UITouch+CC.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328E419B2EC89002A8D8A /* UITouch+CC.m */; };
+		8D5328E819B2EC89002A8D8A /* CCAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328E719B2EC89002A8D8A /* CCAppDelegate.m */; };
+		8D5328EC19B2EC89002A8D8A /* CCDirectorMac.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328EB19B2EC89002A8D8A /* CCDirectorMac.m */; };
+		8D5328EF19B2EC89002A8D8A /* CCGLView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328EE19B2EC89002A8D8A /* CCGLView.m */; };
+		8D5328F219B2EC89002A8D8A /* CCWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328F119B2EC89002A8D8A /* CCWindow.m */; };
+		8D5328F519B2EC89002A8D8A /* NSEvent+CC.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328F419B2EC89002A8D8A /* NSEvent+CC.m */; };
+		8D5328F719B2EC89002A8D8A /* base64.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328F619B2EC89002A8D8A /* base64.c */; };
+		8D5328FB19B2EC89002A8D8A /* CCFileUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328FA19B2EC89002A8D8A /* CCFileUtils.m */; };
+		8D5328FE19B2EC8A002A8D8A /* CCColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5328FD19B2EC8A002A8D8A /* CCColor.m */; };
+		8D53290219B2EC8A002A8D8A /* CCProfiling.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53290119B2EC8A002A8D8A /* CCProfiling.m */; };
+		8D53290419B2EC8A002A8D8A /* ccUtils.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D53290319B2EC8A002A8D8A /* ccUtils.c */; };
+		8D53290919B2EC8A002A8D8A /* CCVertex.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53290819B2EC8A002A8D8A /* CCVertex.m */; };
+		8D53290C19B2EC8A002A8D8A /* CGPointExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53290B19B2EC8A002A8D8A /* CGPointExtension.m */; };
+		8D53290F19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53290E19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.m */; };
+		8D53291219B2EC8A002A8D8A /* NSThread+performBlock.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53291119B2EC8A002A8D8A /* NSThread+performBlock.m */; };
+		8D53291619B2EC8A002A8D8A /* TGAlib.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53291519B2EC8A002A8D8A /* TGAlib.m */; };
+		8D53291C19B2EC8A002A8D8A /* ZipUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53291B19B2EC8A002A8D8A /* ZipUtils.m */; };
+		8D53291E19B2EC8A002A8D8A /* LICENSE_cocos2d.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D53291D19B2EC8A002A8D8A /* LICENSE_cocos2d.txt */; };
+		8D53292419B2EC8A002A8D8A /* OALAction.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53292319B2EC8A002A8D8A /* OALAction.m */; };
+		8D53292719B2EC8A002A8D8A /* OALActionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53292619B2EC8A002A8D8A /* OALActionManager.m */; };
+		8D53292A19B2EC8A002A8D8A /* OALAudioActions.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53292919B2EC8A002A8D8A /* OALAudioActions.m */; };
+		8D53292D19B2EC8A002A8D8A /* OALUtilityActions.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53292C19B2EC8A002A8D8A /* OALUtilityActions.m */; };
+		8D53293119B2EC8A002A8D8A /* OALAudioTrack.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53293019B2EC8A002A8D8A /* OALAudioTrack.m */; };
+		8D53293419B2EC8A002A8D8A /* OALAudioTrackNotifications.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53293319B2EC8A002A8D8A /* OALAudioTrackNotifications.m */; };
+		8D53293719B2EC8A002A8D8A /* OALAudioTracks.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53293619B2EC8A002A8D8A /* OALAudioTracks.m */; };
+		8D53293A19B2EC8A002A8D8A /* OALSimpleAudio.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53293919B2EC8A002A8D8A /* OALSimpleAudio.m */; };
+		8D53294019B2EC8A002A8D8A /* ALBuffer.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53293F19B2EC8A002A8D8A /* ALBuffer.m */; };
+		8D53294319B2EC8A002A8D8A /* ALCaptureDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53294219B2EC8A002A8D8A /* ALCaptureDevice.m */; };
+		8D53294619B2EC8A002A8D8A /* ALChannelSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53294519B2EC8A002A8D8A /* ALChannelSource.m */; };
+		8D53294919B2EC8A002A8D8A /* ALContext.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53294819B2EC8A002A8D8A /* ALContext.m */; };
+		8D53294C19B2EC8A002A8D8A /* ALDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53294B19B2EC8A002A8D8A /* ALDevice.m */; };
+		8D53294F19B2EC8A002A8D8A /* ALListener.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53294E19B2EC8A002A8D8A /* ALListener.m */; };
+		8D53295319B2EC8A002A8D8A /* ALSoundSourcePool.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53295219B2EC8A002A8D8A /* ALSoundSourcePool.m */; };
+		8D53295619B2EC8A002A8D8A /* ALSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53295519B2EC8A002A8D8A /* ALSource.m */; };
+		8D53295A19B2EC8A002A8D8A /* ALWrapper.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53295919B2EC8A002A8D8A /* ALWrapper.m */; };
+		8D53295D19B2EC8A002A8D8A /* OpenALManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53295C19B2EC8A002A8D8A /* OpenALManager.m */; };
+		8D53296119B2EC8A002A8D8A /* OALAudioSession.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53296019B2EC8A002A8D8A /* OALAudioSession.m */; };
+		8D53296419B2EC8A002A8D8A /* OALSuspendHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53296319B2EC8A002A8D8A /* OALSuspendHandler.m */; };
+		8D53296919B2EC8A002A8D8A /* IOSVersion.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53296819B2EC8A002A8D8A /* IOSVersion.m */; };
+		8D53296B19B2EC8A002A8D8A /* mach_timing.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D53296A19B2EC8A002A8D8A /* mach_timing.c */; };
+		8D53296F19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53296E19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.m */; };
+		8D53297219B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53297119B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.m */; };
+		8D53297519B2EC8A002A8D8A /* OALAudioFile.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53297419B2EC8A002A8D8A /* OALAudioFile.m */; };
+		8D53297919B2EC8A002A8D8A /* OALTools.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53297819B2EC8A002A8D8A /* OALTools.m */; };
+		8D53297F19B2EC8A002A8D8A /* CCButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53297E19B2EC8A002A8D8A /* CCButton.m */; };
+		8D53298219B2EC8A002A8D8A /* CCControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53298119B2EC8A002A8D8A /* CCControl.m */; };
+		8D53298619B2EC8B002A8D8A /* CCControlTextureFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53298519B2EC8B002A8D8A /* CCControlTextureFactory.m */; };
+		8D53298919B2EC8B002A8D8A /* CCScrollView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53298819B2EC8B002A8D8A /* CCScrollView.m */; };
+		8D53298C19B2EC8B002A8D8A /* CCSlider.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53298B19B2EC8B002A8D8A /* CCSlider.m */; };
+		8D53298F19B2EC8B002A8D8A /* CCTableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53298E19B2EC8B002A8D8A /* CCTableView.m */; };
+		8D53299219B2EC8B002A8D8A /* CCTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53299119B2EC8B002A8D8A /* CCTextField.m */; };
+		8D53299819B2EC8B002A8D8A /* CCAnimationManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53299719B2EC8B002A8D8A /* CCAnimationManager.m */; };
+		8D53299B19B2EC8B002A8D8A /* CCBAnimationManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53299A19B2EC8B002A8D8A /* CCBAnimationManager.m */; };
+		8D53299E19B2EC8B002A8D8A /* CCBKeyframe.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D53299D19B2EC8B002A8D8A /* CCBKeyframe.m */; };
+		8D5329A119B2EC8B002A8D8A /* CCBReader.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329A019B2EC8B002A8D8A /* CCBReader.m */; };
+		8D5329A419B2EC8C002A8D8A /* CCBsequence.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329A319B2EC8C002A8D8A /* CCBsequence.m */; };
+		8D5329A719B2EC8C002A8D8A /* CCBSequenceProperty.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329A619B2EC8C002A8D8A /* CCBSequenceProperty.m */; };
+		8D5329AA19B2EC8C002A8D8A /* CCBLocalizationManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329A919B2EC8C002A8D8A /* CCBLocalizationManager.m */; };
+		8D5329AE19B2EC8C002A8D8A /* LICENSE_CCBReader.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D5329AD19B2EC8C002A8D8A /* LICENSE_CCBReader.txt */; };
+		8D5329CE19B2EC8C002A8D8A /* chipmunk.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329CD19B2EC8C002A8D8A /* chipmunk.c */; };
+		8D5329D019B2EC8C002A8D8A /* cpArbiter.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329CF19B2EC8C002A8D8A /* cpArbiter.c */; };
+		8D5329D219B2EC8C002A8D8A /* cpArray.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329D119B2EC8C002A8D8A /* cpArray.c */; };
+		8D5329D419B2EC8C002A8D8A /* cpBBTree.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329D319B2EC8C002A8D8A /* cpBBTree.c */; };
+		8D5329D619B2EC8C002A8D8A /* cpBody.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329D519B2EC8C002A8D8A /* cpBody.c */; };
+		8D5329D819B2EC8C002A8D8A /* cpCollision.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329D719B2EC8C002A8D8A /* cpCollision.c */; };
+		8D5329DA19B2EC8C002A8D8A /* cpConstraint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329D919B2EC8C002A8D8A /* cpConstraint.c */; };
+		8D5329DC19B2EC8C002A8D8A /* cpDampedRotarySpring.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329DB19B2EC8C002A8D8A /* cpDampedRotarySpring.c */; };
+		8D5329DE19B2EC8C002A8D8A /* cpDampedSpring.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329DD19B2EC8C002A8D8A /* cpDampedSpring.c */; };
+		8D5329E019B2EC8C002A8D8A /* cpGearJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329DF19B2EC8C002A8D8A /* cpGearJoint.c */; };
+		8D5329E219B2EC8C002A8D8A /* cpGrooveJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329E119B2EC8C002A8D8A /* cpGrooveJoint.c */; };
+		8D5329E419B2EC8C002A8D8A /* cpHashSet.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329E319B2EC8C002A8D8A /* cpHashSet.c */; };
+		8D5329E619B2EC8C002A8D8A /* cpPinJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329E519B2EC8C002A8D8A /* cpPinJoint.c */; };
+		8D5329E819B2EC8C002A8D8A /* cpPivotJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329E719B2EC8C002A8D8A /* cpPivotJoint.c */; };
+		8D5329EA19B2EC8C002A8D8A /* cpPolyShape.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329E919B2EC8C002A8D8A /* cpPolyShape.c */; };
+		8D5329EC19B2EC8C002A8D8A /* cpRatchetJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329EB19B2EC8C002A8D8A /* cpRatchetJoint.c */; };
+		8D5329EE19B2EC8C002A8D8A /* cpRotaryLimitJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329ED19B2EC8C002A8D8A /* cpRotaryLimitJoint.c */; };
+		8D5329F019B2EC8C002A8D8A /* cpShape.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329EF19B2EC8C002A8D8A /* cpShape.c */; };
+		8D5329F219B2EC8C002A8D8A /* cpSimpleMotor.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329F119B2EC8C002A8D8A /* cpSimpleMotor.c */; };
+		8D5329F419B2EC8C002A8D8A /* cpSlideJoint.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329F319B2EC8C002A8D8A /* cpSlideJoint.c */; };
+		8D5329F619B2EC8C002A8D8A /* cpSpace.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329F519B2EC8C002A8D8A /* cpSpace.c */; };
+		8D5329F819B2EC8C002A8D8A /* cpSpaceComponent.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329F719B2EC8C002A8D8A /* cpSpaceComponent.c */; };
+		8D5329FA19B2EC8C002A8D8A /* cpSpaceDebug.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329F919B2EC8C002A8D8A /* cpSpaceDebug.c */; };
+		8D5329FC19B2EC8C002A8D8A /* cpSpaceHash.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329FB19B2EC8C002A8D8A /* cpSpaceHash.c */; };
+		8D5329FE19B2EC8C002A8D8A /* cpSpaceQuery.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329FD19B2EC8C002A8D8A /* cpSpaceQuery.c */; };
+		8D532A0019B2EC8C002A8D8A /* cpSpaceStep.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D5329FF19B2EC8C002A8D8A /* cpSpaceStep.c */; };
+		8D532A0219B2EC8C002A8D8A /* cpSpatialIndex.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A0119B2EC8C002A8D8A /* cpSpatialIndex.c */; };
+		8D532A0419B2EC8C002A8D8A /* cpSweep1D.c in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A0319B2EC8C002A8D8A /* cpSweep1D.c */; };
+		8D532A1219B2EC8C002A8D8A /* ChipmunkBody.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A1119B2EC8C002A8D8A /* ChipmunkBody.m */; };
+		8D532A1419B2EC8C002A8D8A /* ChipmunkConstraint.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A1319B2EC8C002A8D8A /* ChipmunkConstraint.m */; };
+		8D532A1619B2EC8C002A8D8A /* ChipmunkMultiGrab.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A1519B2EC8C002A8D8A /* ChipmunkMultiGrab.m */; };
+		8D532A1819B2EC8C002A8D8A /* ChipmunkShape.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A1719B2EC8C002A8D8A /* ChipmunkShape.m */; };
+		8D532A1A19B2EC8C002A8D8A /* ChipmunkSpace.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A1919B2EC8C002A8D8A /* ChipmunkSpace.m */; };
+		8D532A1C19B2EC8C002A8D8A /* LICENSE_Chipmunk.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A1B19B2EC8C002A8D8A /* LICENSE_Chipmunk.txt */; };
+		8D532A2019B2EC8C002A8D8A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A1F19B2EC8C002A8D8A /* main.m */; };
+		8D532A2419B2EC8C002A8D8A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A2319B2EC8C002A8D8A /* AppDelegate.m */; };
+		8D532A2719B2EC8C002A8D8A /* HelloWorldScene.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A2619B2EC8C002A8D8A /* HelloWorldScene.m */; };
+		8D532A2A19B2EC8C002A8D8A /* IntroScene.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A2919B2EC8C002A8D8A /* IntroScene.m */; };
+		8D532A3519B2ECCA002A8D8A /* GamePlayScene.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D532A3419B2ECCA002A8D8A /* GamePlayScene.m */; };
+		8D532A4319B2EDF0002A8D8A /* background-music-aac.caf in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3719B2EDF0002A8D8A /* background-music-aac.caf */; };
+		8D532A4419B2EDF0002A8D8A /* bg.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3819B2EDF0002A8D8A /* bg.jpg */; };
+		8D532A4519B2EDF0002A8D8A /* bg2-hd.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3919B2EDF0002A8D8A /* bg2-hd.png */; };
+		8D532A4619B2EDF0002A8D8A /* bg3-hd.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3A19B2EDF0002A8D8A /* bg3-hd.jpg */; };
+		8D532A4719B2EDF0002A8D8A /* Hero-hd.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3B19B2EDF0002A8D8A /* Hero-hd.png */; };
+		8D532A4819B2EDF0002A8D8A /* monster-hd.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3C19B2EDF0002A8D8A /* monster-hd.png */; };
+		8D532A4919B2EDF0002A8D8A /* monster.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3D19B2EDF0002A8D8A /* monster.png */; };
+		8D532A4A19B2EDF0002A8D8A /* pew-pew-lei.caf in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3E19B2EDF0002A8D8A /* pew-pew-lei.caf */; };
+		8D532A4B19B2EDF0002A8D8A /* player-hd.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A3F19B2EDF0002A8D8A /* player-hd.png */; };
+		8D532A4C19B2EDF0002A8D8A /* player.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A4019B2EDF0002A8D8A /* player.png */; };
+		8D532A4D19B2EDF0002A8D8A /* projectile-hd.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A4119B2EDF0002A8D8A /* projectile-hd.png */; };
+		8D532A4E19B2EDF0002A8D8A /* projectile.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A4219B2EDF0002A8D8A /* projectile.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8D5327BF19B2EC88002A8D8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8D53279D19B2EC87002A8D8A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D5327BD19B2EC88002A8D8A;
+			remoteInfo = ObjectiveChipmunk;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		8D3660BD19B2F5E8002F7898 /* CustomSprite.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = CustomSprite.h; path = Classes/CustomSprite.h; sourceTree = "<group>"; };
+		8D3660BE19B2F5E8002F7898 /* CustomSprite.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = CustomSprite.m; path = Classes/CustomSprite.m; sourceTree = "<group>"; };
+		8D5327A519B2EC88002A8D8A /* cc2d3_ruTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cc2d3_ruTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5327A819B2EC88002A8D8A /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		8D5327AA19B2EC88002A8D8A /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
+		8D5327AC19B2EC88002A8D8A /* OpenAL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenAL.framework; path = System/Library/Frameworks/OpenAL.framework; sourceTree = SDKROOT; };
+		8D5327AE19B2EC88002A8D8A /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		8D5327B019B2EC88002A8D8A /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		8D5327B219B2EC88002A8D8A /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		8D5327B419B2EC88002A8D8A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		8D5327B619B2EC88002A8D8A /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		8D5327B819B2EC88002A8D8A /* CoreText.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreText.framework; path = System/Library/Frameworks/CoreText.framework; sourceTree = SDKROOT; };
+		8D5327BA19B2EC88002A8D8A /* GLKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GLKit.framework; path = System/Library/Frameworks/GLKit.framework; sourceTree = SDKROOT; };
+		8D5327BE19B2EC88002A8D8A /* libObjectiveChipmunk.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libObjectiveChipmunk.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5327C419B2EC88002A8D8A /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Default.png; path = Resources/Default.png; sourceTree = "<group>"; };
+		8D5327C619B2EC88002A8D8A /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default@2x.png"; path = "Resources/Default@2x.png"; sourceTree = "<group>"; };
+		8D5327C819B2EC88002A8D8A /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default-568h@2x.png"; path = "Resources/Default-568h@2x.png"; sourceTree = "<group>"; };
+		8D5327CA19B2EC88002A8D8A /* Default-Landscape~ipad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Default-Landscape~ipad.png"; path = "Resources/Default-Landscape~ipad.png"; sourceTree = "<group>"; };
+		8D5327CD19B2EC88002A8D8A /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Icon.png; path = Resources/Icons/Icon.png; sourceTree = "<group>"; };
+		8D5327CF19B2EC88002A8D8A /* Icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon@2x.png"; path = "Resources/Icons/Icon@2x.png"; sourceTree = "<group>"; };
+		8D5327D119B2EC88002A8D8A /* Icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-72.png"; path = "Resources/Icons/Icon-72.png"; sourceTree = "<group>"; };
+		8D5327D319B2EC88002A8D8A /* Icon-72@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-72@2x.png"; path = "Resources/Icons/Icon-72@2x.png"; sourceTree = "<group>"; };
+		8D5327D519B2EC88002A8D8A /* Icon-76.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-76.png"; path = "Resources/Icons/Icon-76.png"; sourceTree = "<group>"; };
+		8D5327D719B2EC88002A8D8A /* Icon-76@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-76@2x.png"; path = "Resources/Icons/Icon-76@2x.png"; sourceTree = "<group>"; };
+		8D5327D919B2EC88002A8D8A /* Icon-120.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-120.png"; path = "Resources/Icons/Icon-120.png"; sourceTree = "<group>"; };
+		8D5327DB19B2EC88002A8D8A /* Icon-iPad-Spotlight-iOS7@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-iPad-Spotlight-iOS7@2x.png"; path = "Resources/Icons/Icon-iPad-Spotlight-iOS7@2x.png"; sourceTree = "<group>"; };
+		8D5327DD19B2EC88002A8D8A /* Icon-Small-50.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-Small-50.png"; path = "Resources/Icons/Icon-Small-50.png"; sourceTree = "<group>"; };
+		8D5327DF19B2EC88002A8D8A /* Icon-Small.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-Small.png"; path = "Resources/Icons/Icon-Small.png"; sourceTree = "<group>"; };
+		8D5327E119B2EC88002A8D8A /* Icon-Small@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-Small@2x.png"; path = "Resources/Icons/Icon-Small@2x.png"; sourceTree = "<group>"; };
+		8D5327E319B2EC88002A8D8A /* Icon-Spotlight-iOS7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-Spotlight-iOS7.png"; path = "Resources/Icons/Icon-Spotlight-iOS7.png"; sourceTree = "<group>"; };
+		8D5327E519B2EC88002A8D8A /* Icon-Spotlight-iOS7@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "Icon-Spotlight-iOS7@2x.png"; path = "Resources/Icons/Icon-Spotlight-iOS7@2x.png"; sourceTree = "<group>"; };
+		8D5327E719B2EC88002A8D8A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Resources/Info.plist; sourceTree = "<group>"; };
+		8D5327E819B2EC88002A8D8A /* iTunesArtwork */ = {isa = PBXFileReference; lastKnownFileType = file; name = iTunesArtwork; path = ../iTunesArtwork; sourceTree = "<group>"; };
+		8D5327EA19B2EC88002A8D8A /* iTunesArtwork@2x */ = {isa = PBXFileReference; lastKnownFileType = file; name = "iTunesArtwork@2x"; path = "../iTunesArtwork@2x"; sourceTree = "<group>"; };
+		8D5327EF19B2EC88002A8D8A /* CCEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffect.h; path = Libraries/cocos2d/CCEffect.h; sourceTree = "<group>"; };
+		8D5327F019B2EC88002A8D8A /* CCEffectBrightness.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectBrightness.h; path = Libraries/cocos2d/CCEffectBrightness.h; sourceTree = "<group>"; };
+		8D5327F119B2EC88002A8D8A /* CCEffectContrast.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectContrast.h; path = Libraries/cocos2d/CCEffectContrast.h; sourceTree = "<group>"; };
+		8D5327F219B2EC88002A8D8A /* CCEffectColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectColor.h; path = Libraries/cocos2d/CCEffectColor.h; sourceTree = "<group>"; };
+		8D5327F319B2EC88002A8D8A /* CCEffectColorPulse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectColorPulse.h; path = Libraries/cocos2d/CCEffectColorPulse.h; sourceTree = "<group>"; };
+		8D5327F419B2EC88002A8D8A /* CCEffectGlow.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectGlow.h; path = Libraries/cocos2d/CCEffectGlow.h; sourceTree = "<group>"; };
+		8D5327F519B2EC88002A8D8A /* CCEffectPixellate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectPixellate.h; path = Libraries/cocos2d/CCEffectPixellate.h; sourceTree = "<group>"; };
+		8D5327F719B2EC88002A8D8A /* CCEffectNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectNode.h; path = Libraries/cocos2d/CCEffectNode.h; sourceTree = "<group>"; };
+		8D5327F819B2EC88002A8D8A /* CCEffectStack.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectStack.h; path = Libraries/cocos2d/CCEffectStack.h; sourceTree = "<group>"; };
+		8D5327F919B2EC88002A8D8A /* CCEffectTexture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectTexture.h; path = Libraries/cocos2d/CCEffectTexture.h; sourceTree = "<group>"; };
+		8D5327FA19B2EC88002A8D8A /* CCEffect_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffect_Private.h; path = Libraries/cocos2d/CCEffect_Private.h; sourceTree = "<group>"; };
+		8D5327FB19B2EC88002A8D8A /* CCEffectStack_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCEffectStack_Private.h; path = Libraries/cocos2d/CCEffectStack_Private.h; sourceTree = "<group>"; };
+		8D5327FC19B2EC88002A8D8A /* CCEffect.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffect.m; path = Libraries/cocos2d/CCEffect.m; sourceTree = "<group>"; };
+		8D5327FE19B2EC88002A8D8A /* CCEffectBrightness.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectBrightness.m; path = Libraries/cocos2d/CCEffectBrightness.m; sourceTree = "<group>"; };
+		8D53280019B2EC88002A8D8A /* CCEffectContrast.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectContrast.m; path = Libraries/cocos2d/CCEffectContrast.m; sourceTree = "<group>"; };
+		8D53280219B2EC88002A8D8A /* CCEffectColor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectColor.m; path = Libraries/cocos2d/CCEffectColor.m; sourceTree = "<group>"; };
+		8D53280419B2EC88002A8D8A /* CCEffectColorPulse.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectColorPulse.m; path = Libraries/cocos2d/CCEffectColorPulse.m; sourceTree = "<group>"; };
+		8D53280619B2EC88002A8D8A /* CCEffectGlow.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectGlow.m; path = Libraries/cocos2d/CCEffectGlow.m; sourceTree = "<group>"; };
+		8D53280819B2EC88002A8D8A /* CCEffectPixellate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectPixellate.m; path = Libraries/cocos2d/CCEffectPixellate.m; sourceTree = "<group>"; };
+		8D53280A19B2EC88002A8D8A /* CCEffectNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectNode.m; path = Libraries/cocos2d/CCEffectNode.m; sourceTree = "<group>"; };
+		8D53280C19B2EC88002A8D8A /* CCEffectStack.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectStack.m; path = Libraries/cocos2d/CCEffectStack.m; sourceTree = "<group>"; };
+		8D53280E19B2EC88002A8D8A /* CCEffectTexture.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCEffectTexture.m; path = Libraries/cocos2d/CCEffectTexture.m; sourceTree = "<group>"; };
+		8D53281119B2EC88002A8D8A /* CCRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCRenderer.h; path = Libraries/cocos2d/CCRenderer.h; sourceTree = "<group>"; };
+		8D53281219B2EC88002A8D8A /* CCRenderer_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCRenderer_Private.h; path = Libraries/cocos2d/CCRenderer_Private.h; sourceTree = "<group>"; };
+		8D53281319B2EC88002A8D8A /* CCRenderer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCRenderer.m; path = Libraries/cocos2d/CCRenderer.m; sourceTree = "<group>"; };
+		8D53281519B2EC88002A8D8A /* CCShader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCShader.h; path = Libraries/cocos2d/CCShader.h; sourceTree = "<group>"; };
+		8D53281619B2EC88002A8D8A /* CCShader_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCShader_Private.h; path = Libraries/cocos2d/CCShader_Private.h; sourceTree = "<group>"; };
+		8D53281719B2EC88002A8D8A /* CCShader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCShader.m; path = Libraries/cocos2d/CCShader.m; sourceTree = "<group>"; };
+		8D53281A19B2EC88002A8D8A /* CCCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCCache.h; path = Libraries/cocos2d/CCCache.h; sourceTree = "<group>"; };
+		8D53281B19B2EC88002A8D8A /* CCCache.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCCache.m; path = Libraries/cocos2d/CCCache.m; sourceTree = "<group>"; };
+		8D53281E19B2EC88002A8D8A /* CCAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCAction.h; path = Libraries/cocos2d/CCAction.h; sourceTree = "<group>"; };
+		8D53281F19B2EC88002A8D8A /* CCAction.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCAction.m; path = Libraries/cocos2d/CCAction.m; sourceTree = "<group>"; };
+		8D53282119B2EC88002A8D8A /* CCActionCatmullRom.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionCatmullRom.h; path = Libraries/cocos2d/CCActionCatmullRom.h; sourceTree = "<group>"; };
+		8D53282219B2EC88002A8D8A /* CCActionCatmullRom.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionCatmullRom.m; path = Libraries/cocos2d/CCActionCatmullRom.m; sourceTree = "<group>"; };
+		8D53282419B2EC88002A8D8A /* CCActionEase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionEase.h; path = Libraries/cocos2d/CCActionEase.h; sourceTree = "<group>"; };
+		8D53282519B2EC88002A8D8A /* CCActionEase.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionEase.m; path = Libraries/cocos2d/CCActionEase.m; sourceTree = "<group>"; };
+		8D53282719B2EC88002A8D8A /* CCActionInstant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionInstant.h; path = Libraries/cocos2d/CCActionInstant.h; sourceTree = "<group>"; };
+		8D53282819B2EC88002A8D8A /* CCActionInstant.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionInstant.m; path = Libraries/cocos2d/CCActionInstant.m; sourceTree = "<group>"; };
+		8D53282A19B2EC88002A8D8A /* CCActionInterval.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionInterval.h; path = Libraries/cocos2d/CCActionInterval.h; sourceTree = "<group>"; };
+		8D53282B19B2EC88002A8D8A /* CCActionInterval.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionInterval.m; path = Libraries/cocos2d/CCActionInterval.m; sourceTree = "<group>"; };
+		8D53282D19B2EC88002A8D8A /* CCActionManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionManager.h; path = Libraries/cocos2d/CCActionManager.h; sourceTree = "<group>"; };
+		8D53282E19B2EC88002A8D8A /* CCActionManager_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionManager_Private.h; path = Libraries/cocos2d/CCActionManager_Private.h; sourceTree = "<group>"; };
+		8D53282F19B2EC88002A8D8A /* CCActionManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionManager.m; path = Libraries/cocos2d/CCActionManager.m; sourceTree = "<group>"; };
+		8D53283119B2EC88002A8D8A /* CCActionProgressTimer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionProgressTimer.h; path = Libraries/cocos2d/CCActionProgressTimer.h; sourceTree = "<group>"; };
+		8D53283219B2EC88002A8D8A /* CCActionProgressTimer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionProgressTimer.m; path = Libraries/cocos2d/CCActionProgressTimer.m; sourceTree = "<group>"; };
+		8D53283419B2EC88002A8D8A /* CCActionTween.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCActionTween.h; path = Libraries/cocos2d/CCActionTween.h; sourceTree = "<group>"; };
+		8D53283519B2EC88002A8D8A /* CCActionTween.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCActionTween.m; path = Libraries/cocos2d/CCActionTween.m; sourceTree = "<group>"; };
+		8D53283819B2EC88002A8D8A /* CCAnimation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCAnimation.h; path = Libraries/cocos2d/CCAnimation.h; sourceTree = "<group>"; };
+		8D53283919B2EC88002A8D8A /* CCAnimation.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCAnimation.m; path = Libraries/cocos2d/CCAnimation.m; sourceTree = "<group>"; };
+		8D53283B19B2EC88002A8D8A /* CCAnimationCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCAnimationCache.h; path = Libraries/cocos2d/CCAnimationCache.h; sourceTree = "<group>"; };
+		8D53283C19B2EC88002A8D8A /* CCAnimationCache.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCAnimationCache.m; path = Libraries/cocos2d/CCAnimationCache.m; sourceTree = "<group>"; };
+		8D53283E19B2EC88002A8D8A /* CCClippingNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCClippingNode.h; path = Libraries/cocos2d/CCClippingNode.h; sourceTree = "<group>"; };
+		8D53283F19B2EC88002A8D8A /* CCClippingNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCClippingNode.m; path = Libraries/cocos2d/CCClippingNode.m; sourceTree = "<group>"; };
+		8D53284119B2EC88002A8D8A /* ccConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ccConfig.h; path = Libraries/cocos2d/ccConfig.h; sourceTree = "<group>"; };
+		8D53284219B2EC88002A8D8A /* CCConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCConfiguration.h; path = Libraries/cocos2d/CCConfiguration.h; sourceTree = "<group>"; };
+		8D53284319B2EC88002A8D8A /* CCConfiguration.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCConfiguration.m; path = Libraries/cocos2d/CCConfiguration.m; sourceTree = "<group>"; };
+		8D53284519B2EC88002A8D8A /* CCDirector_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCDirector_Private.h; path = Libraries/cocos2d/CCDirector_Private.h; sourceTree = "<group>"; };
+		8D53284619B2EC88002A8D8A /* CCDirector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCDirector.h; path = Libraries/cocos2d/CCDirector.h; sourceTree = "<group>"; };
+		8D53284719B2EC88002A8D8A /* CCDirector.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCDirector.m; path = Libraries/cocos2d/CCDirector.m; sourceTree = "<group>"; };
+		8D53284A19B2EC88002A8D8A /* CCDrawNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCDrawNode.h; path = Libraries/cocos2d/CCDrawNode.h; sourceTree = "<group>"; };
+		8D53284B19B2EC88002A8D8A /* CCDrawNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCDrawNode.m; path = Libraries/cocos2d/CCDrawNode.m; sourceTree = "<group>"; };
+		8D53284D19B2EC88002A8D8A /* ccFPSImages.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ccFPSImages.h; path = Libraries/cocos2d/ccFPSImages.h; sourceTree = "<group>"; };
+		8D53284E19B2EC88002A8D8A /* ccFPSImages.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ccFPSImages.m; path = Libraries/cocos2d/ccFPSImages.m; sourceTree = "<group>"; };
+		8D53285119B2EC88002A8D8A /* CCLabelBMFont_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCLabelBMFont_Private.h; path = Libraries/cocos2d/CCLabelBMFont_Private.h; sourceTree = "<group>"; };
+		8D53285219B2EC88002A8D8A /* CCLabelBMFont.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCLabelBMFont.h; path = Libraries/cocos2d/CCLabelBMFont.h; sourceTree = "<group>"; };
+		8D53285319B2EC89002A8D8A /* CCLabelBMFont.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCLabelBMFont.m; path = Libraries/cocos2d/CCLabelBMFont.m; sourceTree = "<group>"; };
+		8D53285519B2EC89002A8D8A /* CCLabelTTF.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCLabelTTF.h; path = Libraries/cocos2d/CCLabelTTF.h; sourceTree = "<group>"; };
+		8D53285619B2EC89002A8D8A /* CCLabelTTF.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCLabelTTF.m; path = Libraries/cocos2d/CCLabelTTF.m; sourceTree = "<group>"; };
+		8D53285819B2EC89002A8D8A /* CCNodeColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCNodeColor.h; path = Libraries/cocos2d/CCNodeColor.h; sourceTree = "<group>"; };
+		8D53285919B2EC89002A8D8A /* CCNodeColor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCNodeColor.m; path = Libraries/cocos2d/CCNodeColor.m; sourceTree = "<group>"; };
+		8D53285C19B2EC89002A8D8A /* CCLayout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCLayout.h; path = Libraries/cocos2d/CCLayout.h; sourceTree = "<group>"; };
+		8D53285D19B2EC89002A8D8A /* CCLayout.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCLayout.m; path = Libraries/cocos2d/CCLayout.m; sourceTree = "<group>"; };
+		8D53285F19B2EC89002A8D8A /* CCLayoutBox.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCLayoutBox.h; path = Libraries/cocos2d/CCLayoutBox.h; sourceTree = "<group>"; };
+		8D53286019B2EC89002A8D8A /* CCLayoutBox.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCLayoutBox.m; path = Libraries/cocos2d/CCLayoutBox.m; sourceTree = "<group>"; };
+		8D53286219B2EC89002A8D8A /* ccMacros.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ccMacros.h; path = Libraries/cocos2d/ccMacros.h; sourceTree = "<group>"; };
+		8D53286319B2EC89002A8D8A /* CCMotionStreak.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCMotionStreak.h; path = Libraries/cocos2d/CCMotionStreak.h; sourceTree = "<group>"; };
+		8D53286419B2EC89002A8D8A /* CCMotionStreak.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCMotionStreak.m; path = Libraries/cocos2d/CCMotionStreak.m; sourceTree = "<group>"; };
+		8D53286719B2EC89002A8D8A /* CCNode_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCNode_Private.h; path = Libraries/cocos2d/CCNode_Private.h; sourceTree = "<group>"; };
+		8D53286819B2EC89002A8D8A /* CCNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCNode.h; path = Libraries/cocos2d/CCNode.h; sourceTree = "<group>"; };
+		8D53286919B2EC89002A8D8A /* CCNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCNode.m; path = Libraries/cocos2d/CCNode.m; sourceTree = "<group>"; };
+		8D53286B19B2EC89002A8D8A /* CCNode+Debug.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "CCNode+Debug.h"; path = "Libraries/cocos2d/CCNode+Debug.h"; sourceTree = "<group>"; };
+		8D53286C19B2EC89002A8D8A /* CCNode+Debug.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "CCNode+Debug.m"; path = "Libraries/cocos2d/CCNode+Debug.m"; sourceTree = "<group>"; };
+		8D53286F19B2EC89002A8D8A /* CCParallaxNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParallaxNode.h; path = Libraries/cocos2d/CCParallaxNode.h; sourceTree = "<group>"; };
+		8D53287019B2EC89002A8D8A /* CCParallaxNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCParallaxNode.m; path = Libraries/cocos2d/CCParallaxNode.m; sourceTree = "<group>"; };
+		8D53287319B2EC89002A8D8A /* CCParticleBatchNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParticleBatchNode.h; path = Libraries/cocos2d/CCParticleBatchNode.h; sourceTree = "<group>"; };
+		8D53287419B2EC89002A8D8A /* CCParticleBatchNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCParticleBatchNode.m; path = Libraries/cocos2d/CCParticleBatchNode.m; sourceTree = "<group>"; };
+		8D53287619B2EC89002A8D8A /* CCParticleExamples.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParticleExamples.h; path = Libraries/cocos2d/CCParticleExamples.h; sourceTree = "<group>"; };
+		8D53287719B2EC89002A8D8A /* CCParticleExamples.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCParticleExamples.m; path = Libraries/cocos2d/CCParticleExamples.m; sourceTree = "<group>"; };
+		8D53287919B2EC89002A8D8A /* CCParticleSystem_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParticleSystem_Private.h; path = Libraries/cocos2d/CCParticleSystem_Private.h; sourceTree = "<group>"; };
+		8D53287A19B2EC89002A8D8A /* CCParticleSystem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParticleSystem.h; path = Libraries/cocos2d/CCParticleSystem.h; sourceTree = "<group>"; };
+		8D53287B19B2EC89002A8D8A /* CCParticleSystem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCParticleSystem.m; path = Libraries/cocos2d/CCParticleSystem.m; sourceTree = "<group>"; };
+		8D53287D19B2EC89002A8D8A /* CCParticleSystemBase_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParticleSystemBase_Private.h; path = Libraries/cocos2d/CCParticleSystemBase_Private.h; sourceTree = "<group>"; };
+		8D53287E19B2EC89002A8D8A /* CCParticleSystemBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCParticleSystemBase.h; path = Libraries/cocos2d/CCParticleSystemBase.h; sourceTree = "<group>"; };
+		8D53287F19B2EC89002A8D8A /* CCParticleSystemBase.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCParticleSystemBase.m; path = Libraries/cocos2d/CCParticleSystemBase.m; sourceTree = "<group>"; };
+		8D53288219B2EC89002A8D8A /* CCPhysics+ObjectiveChipmunk.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "CCPhysics+ObjectiveChipmunk.h"; path = "Libraries/cocos2d/CCPhysics+ObjectiveChipmunk.h"; sourceTree = "<group>"; };
+		8D53288319B2EC89002A8D8A /* CCPhysicsBody.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCPhysicsBody.h; path = Libraries/cocos2d/CCPhysicsBody.h; sourceTree = "<group>"; };
+		8D53288419B2EC89002A8D8A /* CCPhysicsBody.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCPhysicsBody.m; path = Libraries/cocos2d/CCPhysicsBody.m; sourceTree = "<group>"; };
+		8D53288619B2EC89002A8D8A /* CCPhysicsJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCPhysicsJoint.h; path = Libraries/cocos2d/CCPhysicsJoint.h; sourceTree = "<group>"; };
+		8D53288719B2EC89002A8D8A /* CCPhysicsJoint.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCPhysicsJoint.m; path = Libraries/cocos2d/CCPhysicsJoint.m; sourceTree = "<group>"; };
+		8D53288919B2EC89002A8D8A /* CCPhysicsNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCPhysicsNode.h; path = Libraries/cocos2d/CCPhysicsNode.h; sourceTree = "<group>"; };
+		8D53288A19B2EC89002A8D8A /* CCPhysicsNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCPhysicsNode.m; path = Libraries/cocos2d/CCPhysicsNode.m; sourceTree = "<group>"; };
+		8D53288C19B2EC89002A8D8A /* CCPhysicsShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCPhysicsShape.h; path = Libraries/cocos2d/CCPhysicsShape.h; sourceTree = "<group>"; };
+		8D53288D19B2EC89002A8D8A /* CCPhysicsShape.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCPhysicsShape.m; path = Libraries/cocos2d/CCPhysicsShape.m; sourceTree = "<group>"; };
+		8D53288F19B2EC89002A8D8A /* CCProgressNode_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCProgressNode_Private.h; path = Libraries/cocos2d/CCProgressNode_Private.h; sourceTree = "<group>"; };
+		8D53289019B2EC89002A8D8A /* CCProgressNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCProgressNode.h; path = Libraries/cocos2d/CCProgressNode.h; sourceTree = "<group>"; };
+		8D53289119B2EC89002A8D8A /* CCProgressNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCProgressNode.m; path = Libraries/cocos2d/CCProgressNode.m; sourceTree = "<group>"; };
+		8D53289319B2EC89002A8D8A /* CCProtocols.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCProtocols.h; path = Libraries/cocos2d/CCProtocols.h; sourceTree = "<group>"; };
+		8D53289419B2EC89002A8D8A /* CCRenderTexture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCRenderTexture.h; path = Libraries/cocos2d/CCRenderTexture.h; sourceTree = "<group>"; };
+		8D53289519B2EC89002A8D8A /* CCRenderTexture_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCRenderTexture_Private.h; path = Libraries/cocos2d/CCRenderTexture_Private.h; sourceTree = "<group>"; };
+		8D53289619B2EC89002A8D8A /* CCRenderTexture.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCRenderTexture.m; path = Libraries/cocos2d/CCRenderTexture.m; sourceTree = "<group>"; };
+		8D53289919B2EC89002A8D8A /* CCResponder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCResponder.h; path = Libraries/cocos2d/CCResponder.h; sourceTree = "<group>"; };
+		8D53289A19B2EC89002A8D8A /* CCResponder.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCResponder.m; path = Libraries/cocos2d/CCResponder.m; sourceTree = "<group>"; };
+		8D53289C19B2EC89002A8D8A /* CCResponderManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCResponderManager.h; path = Libraries/cocos2d/CCResponderManager.h; sourceTree = "<group>"; };
+		8D53289D19B2EC89002A8D8A /* CCResponderManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCResponderManager.m; path = Libraries/cocos2d/CCResponderManager.m; sourceTree = "<group>"; };
+		8D5328A019B2EC89002A8D8A /* CCScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCScene.h; path = Libraries/cocos2d/CCScene.h; sourceTree = "<group>"; };
+		8D5328A119B2EC89002A8D8A /* CCScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCScene.m; path = Libraries/cocos2d/CCScene.m; sourceTree = "<group>"; };
+		8D5328A319B2EC89002A8D8A /* CCScheduler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCScheduler.h; path = Libraries/cocos2d/CCScheduler.h; sourceTree = "<group>"; };
+		8D5328A419B2EC89002A8D8A /* CCScheduler.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCScheduler.m; path = Libraries/cocos2d/CCScheduler.m; sourceTree = "<group>"; };
+		8D5328A619B2EC89002A8D8A /* CCSprite_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSprite_Private.h; path = Libraries/cocos2d/CCSprite_Private.h; sourceTree = "<group>"; };
+		8D5328A719B2EC89002A8D8A /* CCSprite.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSprite.h; path = Libraries/cocos2d/CCSprite.h; sourceTree = "<group>"; };
+		8D5328A819B2EC89002A8D8A /* CCSprite.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCSprite.m; path = Libraries/cocos2d/CCSprite.m; sourceTree = "<group>"; };
+		8D5328AA19B2EC89002A8D8A /* CCSprite9Slice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSprite9Slice.h; path = Libraries/cocos2d/CCSprite9Slice.h; sourceTree = "<group>"; };
+		8D5328AB19B2EC89002A8D8A /* CCSprite9Slice.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCSprite9Slice.m; path = Libraries/cocos2d/CCSprite9Slice.m; sourceTree = "<group>"; };
+		8D5328AD19B2EC89002A8D8A /* CCSpriteBatchNode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSpriteBatchNode.h; path = Libraries/cocos2d/CCSpriteBatchNode.h; sourceTree = "<group>"; };
+		8D5328AE19B2EC89002A8D8A /* CCSpriteBatchNode.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCSpriteBatchNode.m; path = Libraries/cocos2d/CCSpriteBatchNode.m; sourceTree = "<group>"; };
+		8D5328B019B2EC89002A8D8A /* CCSpriteFrame.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSpriteFrame.h; path = Libraries/cocos2d/CCSpriteFrame.h; sourceTree = "<group>"; };
+		8D5328B119B2EC89002A8D8A /* CCSpriteFrame.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCSpriteFrame.m; path = Libraries/cocos2d/CCSpriteFrame.m; sourceTree = "<group>"; };
+		8D5328B319B2EC89002A8D8A /* CCSpriteFrameCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSpriteFrameCache.h; path = Libraries/cocos2d/CCSpriteFrameCache.h; sourceTree = "<group>"; };
+		8D5328B419B2EC89002A8D8A /* CCSpriteFrameCache.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCSpriteFrameCache.m; path = Libraries/cocos2d/CCSpriteFrameCache.m; sourceTree = "<group>"; };
+		8D5328B719B2EC89002A8D8A /* CCTexture_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTexture_Private.h; path = Libraries/cocos2d/CCTexture_Private.h; sourceTree = "<group>"; };
+		8D5328B819B2EC89002A8D8A /* CCTexture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTexture.h; path = Libraries/cocos2d/CCTexture.h; sourceTree = "<group>"; };
+		8D5328B919B2EC89002A8D8A /* CCTexture.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTexture.m; path = Libraries/cocos2d/CCTexture.m; sourceTree = "<group>"; };
+		8D5328BB19B2EC89002A8D8A /* CCTextureCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTextureCache.h; path = Libraries/cocos2d/CCTextureCache.h; sourceTree = "<group>"; };
+		8D5328BC19B2EC89002A8D8A /* CCTextureCache.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTextureCache.m; path = Libraries/cocos2d/CCTextureCache.m; sourceTree = "<group>"; };
+		8D5328BE19B2EC89002A8D8A /* CCTexturePVR.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTexturePVR.h; path = Libraries/cocos2d/CCTexturePVR.h; sourceTree = "<group>"; };
+		8D5328BF19B2EC89002A8D8A /* CCTexturePVR.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTexturePVR.m; path = Libraries/cocos2d/CCTexturePVR.m; sourceTree = "<group>"; };
+		8D5328C119B2EC89002A8D8A /* CCTiledMap.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTiledMap.h; path = Libraries/cocos2d/CCTiledMap.h; sourceTree = "<group>"; };
+		8D5328C219B2EC89002A8D8A /* CCTiledMap.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTiledMap.m; path = Libraries/cocos2d/CCTiledMap.m; sourceTree = "<group>"; };
+		8D5328C419B2EC89002A8D8A /* CCTiledMapLayer_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTiledMapLayer_Private.h; path = Libraries/cocos2d/CCTiledMapLayer_Private.h; sourceTree = "<group>"; };
+		8D5328C519B2EC89002A8D8A /* CCTiledMapLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTiledMapLayer.h; path = Libraries/cocos2d/CCTiledMapLayer.h; sourceTree = "<group>"; };
+		8D5328C619B2EC89002A8D8A /* CCTiledMapLayer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTiledMapLayer.m; path = Libraries/cocos2d/CCTiledMapLayer.m; sourceTree = "<group>"; };
+		8D5328C819B2EC89002A8D8A /* CCTiledMapObjectGroup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTiledMapObjectGroup.h; path = Libraries/cocos2d/CCTiledMapObjectGroup.h; sourceTree = "<group>"; };
+		8D5328C919B2EC89002A8D8A /* CCTiledMapObjectGroup.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTiledMapObjectGroup.m; path = Libraries/cocos2d/CCTiledMapObjectGroup.m; sourceTree = "<group>"; };
+		8D5328CB19B2EC89002A8D8A /* CCTMXXMLParser.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTMXXMLParser.h; path = Libraries/cocos2d/CCTMXXMLParser.h; sourceTree = "<group>"; };
+		8D5328CC19B2EC89002A8D8A /* CCTMXXMLParser.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTMXXMLParser.m; path = Libraries/cocos2d/CCTMXXMLParser.m; sourceTree = "<group>"; };
+		8D5328CE19B2EC89002A8D8A /* CCTransition.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTransition.h; path = Libraries/cocos2d/CCTransition.h; sourceTree = "<group>"; };
+		8D5328CF19B2EC89002A8D8A /* CCTransition.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTransition.m; path = Libraries/cocos2d/CCTransition.m; sourceTree = "<group>"; };
+		8D5328D119B2EC89002A8D8A /* ccTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ccTypes.h; path = Libraries/cocos2d/ccTypes.h; sourceTree = "<group>"; };
+		8D5328D219B2EC89002A8D8A /* cocos2d.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cocos2d.h; path = Libraries/cocos2d/cocos2d.h; sourceTree = "<group>"; };
+		8D5328D319B2EC89002A8D8A /* cocos2d.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = cocos2d.m; path = Libraries/cocos2d/cocos2d.m; sourceTree = "<group>"; };
+		8D5328D619B2EC89002A8D8A /* CCGL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCGL.h; path = Libraries/cocos2d/Platforms/CCGL.h; sourceTree = "<group>"; };
+		8D5328D719B2EC89002A8D8A /* CCNS.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCNS.h; path = Libraries/cocos2d/Platforms/CCNS.h; sourceTree = "<group>"; };
+		8D5328D919B2EC89002A8D8A /* CCDirectorIOS.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCDirectorIOS.h; path = Libraries/cocos2d/Platforms/iOS/CCDirectorIOS.h; sourceTree = "<group>"; };
+		8D5328DA19B2EC89002A8D8A /* CCDirectorIOS.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCDirectorIOS.m; path = Libraries/cocos2d/Platforms/iOS/CCDirectorIOS.m; sourceTree = "<group>"; };
+		8D5328DC19B2EC89002A8D8A /* CCES2Renderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCES2Renderer.h; path = Libraries/cocos2d/Platforms/iOS/CCES2Renderer.h; sourceTree = "<group>"; };
+		8D5328DD19B2EC89002A8D8A /* CCES2Renderer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCES2Renderer.m; path = Libraries/cocos2d/Platforms/iOS/CCES2Renderer.m; sourceTree = "<group>"; };
+		8D5328DF19B2EC89002A8D8A /* CCESRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCESRenderer.h; path = Libraries/cocos2d/Platforms/iOS/CCESRenderer.h; sourceTree = "<group>"; };
+		8D5328E019B2EC89002A8D8A /* CCGLView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCGLView.h; path = Libraries/cocos2d/Platforms/iOS/CCGLView.h; sourceTree = "<group>"; };
+		8D5328E119B2EC89002A8D8A /* CCGLView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCGLView.m; path = Libraries/cocos2d/Platforms/iOS/CCGLView.m; sourceTree = "<group>"; };
+		8D5328E319B2EC89002A8D8A /* UITouch+CC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "UITouch+CC.h"; path = "Libraries/cocos2d/Platforms/iOS/UITouch+CC.h"; sourceTree = "<group>"; };
+		8D5328E419B2EC89002A8D8A /* UITouch+CC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "UITouch+CC.m"; path = "Libraries/cocos2d/Platforms/iOS/UITouch+CC.m"; sourceTree = "<group>"; };
+		8D5328E619B2EC89002A8D8A /* CCAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCAppDelegate.h; path = Libraries/cocos2d/Platforms/iOS/CCAppDelegate.h; sourceTree = "<group>"; };
+		8D5328E719B2EC89002A8D8A /* CCAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCAppDelegate.m; path = Libraries/cocos2d/Platforms/iOS/CCAppDelegate.m; sourceTree = "<group>"; };
+		8D5328EA19B2EC89002A8D8A /* CCDirectorMac.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCDirectorMac.h; path = Libraries/cocos2d/Platforms/Mac/CCDirectorMac.h; sourceTree = "<group>"; };
+		8D5328EB19B2EC89002A8D8A /* CCDirectorMac.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCDirectorMac.m; path = Libraries/cocos2d/Platforms/Mac/CCDirectorMac.m; sourceTree = "<group>"; };
+		8D5328ED19B2EC89002A8D8A /* CCGLView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCGLView.h; path = Libraries/cocos2d/Platforms/Mac/CCGLView.h; sourceTree = "<group>"; };
+		8D5328EE19B2EC89002A8D8A /* CCGLView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCGLView.m; path = Libraries/cocos2d/Platforms/Mac/CCGLView.m; sourceTree = "<group>"; };
+		8D5328F019B2EC89002A8D8A /* CCWindow.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCWindow.h; path = Libraries/cocos2d/Platforms/Mac/CCWindow.h; sourceTree = "<group>"; };
+		8D5328F119B2EC89002A8D8A /* CCWindow.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCWindow.m; path = Libraries/cocos2d/Platforms/Mac/CCWindow.m; sourceTree = "<group>"; };
+		8D5328F319B2EC89002A8D8A /* NSEvent+CC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSEvent+CC.h"; path = "Libraries/cocos2d/Platforms/Mac/NSEvent+CC.h"; sourceTree = "<group>"; };
+		8D5328F419B2EC89002A8D8A /* NSEvent+CC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "NSEvent+CC.m"; path = "Libraries/cocos2d/Platforms/Mac/NSEvent+CC.m"; sourceTree = "<group>"; };
+		8D5328F619B2EC89002A8D8A /* base64.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = base64.c; path = Libraries/cocos2d/Support/base64.c; sourceTree = "<group>"; };
+		8D5328F819B2EC89002A8D8A /* base64.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = base64.h; path = Libraries/cocos2d/Support/base64.h; sourceTree = "<group>"; };
+		8D5328F919B2EC89002A8D8A /* CCFileUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCFileUtils.h; path = Libraries/cocos2d/Support/CCFileUtils.h; sourceTree = "<group>"; };
+		8D5328FA19B2EC89002A8D8A /* CCFileUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCFileUtils.m; path = Libraries/cocos2d/Support/CCFileUtils.m; sourceTree = "<group>"; };
+		8D5328FC19B2EC8A002A8D8A /* CCColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCColor.h; path = Libraries/cocos2d/Support/CCColor.h; sourceTree = "<group>"; };
+		8D5328FD19B2EC8A002A8D8A /* CCColor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCColor.m; path = Libraries/cocos2d/Support/CCColor.m; sourceTree = "<group>"; };
+		8D53290019B2EC8A002A8D8A /* CCProfiling.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCProfiling.h; path = Libraries/cocos2d/Support/CCProfiling.h; sourceTree = "<group>"; };
+		8D53290119B2EC8A002A8D8A /* CCProfiling.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCProfiling.m; path = Libraries/cocos2d/Support/CCProfiling.m; sourceTree = "<group>"; };
+		8D53290319B2EC8A002A8D8A /* ccUtils.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = ccUtils.c; path = Libraries/cocos2d/Support/ccUtils.c; sourceTree = "<group>"; };
+		8D53290519B2EC8A002A8D8A /* ccUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ccUtils.h; path = Libraries/cocos2d/Support/ccUtils.h; sourceTree = "<group>"; };
+		8D53290719B2EC8A002A8D8A /* CCVertex.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCVertex.h; path = Libraries/cocos2d/Support/CCVertex.h; sourceTree = "<group>"; };
+		8D53290819B2EC8A002A8D8A /* CCVertex.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCVertex.m; path = Libraries/cocos2d/Support/CCVertex.m; sourceTree = "<group>"; };
+		8D53290A19B2EC8A002A8D8A /* CGPointExtension.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CGPointExtension.h; path = Libraries/cocos2d/Support/CGPointExtension.h; sourceTree = "<group>"; };
+		8D53290B19B2EC8A002A8D8A /* CGPointExtension.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CGPointExtension.m; path = Libraries/cocos2d/Support/CGPointExtension.m; sourceTree = "<group>"; };
+		8D53290D19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSAttributedString+CCAdditions.h"; path = "Libraries/cocos2d/Support/NSAttributedString+CCAdditions.h"; sourceTree = "<group>"; };
+		8D53290E19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "NSAttributedString+CCAdditions.m"; path = "Libraries/cocos2d/Support/NSAttributedString+CCAdditions.m"; sourceTree = "<group>"; };
+		8D53291019B2EC8A002A8D8A /* NSThread+performBlock.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSThread+performBlock.h"; path = "Libraries/cocos2d/Support/NSThread+performBlock.h"; sourceTree = "<group>"; };
+		8D53291119B2EC8A002A8D8A /* NSThread+performBlock.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "NSThread+performBlock.m"; path = "Libraries/cocos2d/Support/NSThread+performBlock.m"; sourceTree = "<group>"; };
+		8D53291419B2EC8A002A8D8A /* TGAlib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = TGAlib.h; path = Libraries/cocos2d/Support/TGAlib.h; sourceTree = "<group>"; };
+		8D53291519B2EC8A002A8D8A /* TGAlib.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = TGAlib.m; path = Libraries/cocos2d/Support/TGAlib.m; sourceTree = "<group>"; };
+		8D53291819B2EC8A002A8D8A /* uthash.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = uthash.h; path = Libraries/cocos2d/Support/uthash.h; sourceTree = "<group>"; };
+		8D53291919B2EC8A002A8D8A /* utlist.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = utlist.h; path = Libraries/cocos2d/Support/utlist.h; sourceTree = "<group>"; };
+		8D53291A19B2EC8A002A8D8A /* ZipUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ZipUtils.h; path = Libraries/cocos2d/Support/ZipUtils.h; sourceTree = "<group>"; };
+		8D53291B19B2EC8A002A8D8A /* ZipUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ZipUtils.m; path = Libraries/cocos2d/Support/ZipUtils.m; sourceTree = "<group>"; };
+		8D53291D19B2EC8A002A8D8A /* LICENSE_cocos2d.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE_cocos2d.txt; path = Libraries/LICENSE_cocos2d.txt; sourceTree = "<group>"; };
+		8D53292119B2EC8A002A8D8A /* OALAction+Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "OALAction+Private.h"; path = "Libraries/ObjectAL/Actions/OALAction+Private.h"; sourceTree = "<group>"; };
+		8D53292219B2EC8A002A8D8A /* OALAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAction.h; path = Libraries/ObjectAL/Actions/OALAction.h; sourceTree = "<group>"; };
+		8D53292319B2EC8A002A8D8A /* OALAction.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAction.m; path = Libraries/ObjectAL/Actions/OALAction.m; sourceTree = "<group>"; };
+		8D53292519B2EC8A002A8D8A /* OALActionManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALActionManager.h; path = Libraries/ObjectAL/Actions/OALActionManager.h; sourceTree = "<group>"; };
+		8D53292619B2EC8A002A8D8A /* OALActionManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALActionManager.m; path = Libraries/ObjectAL/Actions/OALActionManager.m; sourceTree = "<group>"; };
+		8D53292819B2EC8A002A8D8A /* OALAudioActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAudioActions.h; path = Libraries/ObjectAL/Actions/OALAudioActions.h; sourceTree = "<group>"; };
+		8D53292919B2EC8A002A8D8A /* OALAudioActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAudioActions.m; path = Libraries/ObjectAL/Actions/OALAudioActions.m; sourceTree = "<group>"; };
+		8D53292B19B2EC8A002A8D8A /* OALUtilityActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALUtilityActions.h; path = Libraries/ObjectAL/Actions/OALUtilityActions.h; sourceTree = "<group>"; };
+		8D53292C19B2EC8A002A8D8A /* OALUtilityActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALUtilityActions.m; path = Libraries/ObjectAL/Actions/OALUtilityActions.m; sourceTree = "<group>"; };
+		8D53292F19B2EC8A002A8D8A /* OALAudioTrack.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAudioTrack.h; path = Libraries/ObjectAL/AudioTrack/OALAudioTrack.h; sourceTree = "<group>"; };
+		8D53293019B2EC8A002A8D8A /* OALAudioTrack.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAudioTrack.m; path = Libraries/ObjectAL/AudioTrack/OALAudioTrack.m; sourceTree = "<group>"; };
+		8D53293219B2EC8A002A8D8A /* OALAudioTrackNotifications.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAudioTrackNotifications.h; path = Libraries/ObjectAL/AudioTrack/OALAudioTrackNotifications.h; sourceTree = "<group>"; };
+		8D53293319B2EC8A002A8D8A /* OALAudioTrackNotifications.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAudioTrackNotifications.m; path = Libraries/ObjectAL/AudioTrack/OALAudioTrackNotifications.m; sourceTree = "<group>"; };
+		8D53293519B2EC8A002A8D8A /* OALAudioTracks.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAudioTracks.h; path = Libraries/ObjectAL/AudioTrack/OALAudioTracks.h; sourceTree = "<group>"; };
+		8D53293619B2EC8A002A8D8A /* OALAudioTracks.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAudioTracks.m; path = Libraries/ObjectAL/AudioTrack/OALAudioTracks.m; sourceTree = "<group>"; };
+		8D53293819B2EC8A002A8D8A /* OALSimpleAudio.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALSimpleAudio.h; path = Libraries/ObjectAL/OALSimpleAudio.h; sourceTree = "<group>"; };
+		8D53293919B2EC8A002A8D8A /* OALSimpleAudio.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALSimpleAudio.m; path = Libraries/ObjectAL/OALSimpleAudio.m; sourceTree = "<group>"; };
+		8D53293B19B2EC8A002A8D8A /* ObjectAL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ObjectAL.h; path = Libraries/ObjectAL/ObjectAL.h; sourceTree = "<group>"; };
+		8D53293C19B2EC8A002A8D8A /* ObjectALConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ObjectALConfig.h; path = Libraries/ObjectAL/ObjectALConfig.h; sourceTree = "<group>"; };
+		8D53293E19B2EC8A002A8D8A /* ALBuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALBuffer.h; path = Libraries/ObjectAL/OpenAL/ALBuffer.h; sourceTree = "<group>"; };
+		8D53293F19B2EC8A002A8D8A /* ALBuffer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALBuffer.m; path = Libraries/ObjectAL/OpenAL/ALBuffer.m; sourceTree = "<group>"; };
+		8D53294119B2EC8A002A8D8A /* ALCaptureDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALCaptureDevice.h; path = Libraries/ObjectAL/OpenAL/ALCaptureDevice.h; sourceTree = "<group>"; };
+		8D53294219B2EC8A002A8D8A /* ALCaptureDevice.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALCaptureDevice.m; path = Libraries/ObjectAL/OpenAL/ALCaptureDevice.m; sourceTree = "<group>"; };
+		8D53294419B2EC8A002A8D8A /* ALChannelSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALChannelSource.h; path = Libraries/ObjectAL/OpenAL/ALChannelSource.h; sourceTree = "<group>"; };
+		8D53294519B2EC8A002A8D8A /* ALChannelSource.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALChannelSource.m; path = Libraries/ObjectAL/OpenAL/ALChannelSource.m; sourceTree = "<group>"; };
+		8D53294719B2EC8A002A8D8A /* ALContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALContext.h; path = Libraries/ObjectAL/OpenAL/ALContext.h; sourceTree = "<group>"; };
+		8D53294819B2EC8A002A8D8A /* ALContext.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALContext.m; path = Libraries/ObjectAL/OpenAL/ALContext.m; sourceTree = "<group>"; };
+		8D53294A19B2EC8A002A8D8A /* ALDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALDevice.h; path = Libraries/ObjectAL/OpenAL/ALDevice.h; sourceTree = "<group>"; };
+		8D53294B19B2EC8A002A8D8A /* ALDevice.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALDevice.m; path = Libraries/ObjectAL/OpenAL/ALDevice.m; sourceTree = "<group>"; };
+		8D53294D19B2EC8A002A8D8A /* ALListener.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALListener.h; path = Libraries/ObjectAL/OpenAL/ALListener.h; sourceTree = "<group>"; };
+		8D53294E19B2EC8A002A8D8A /* ALListener.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALListener.m; path = Libraries/ObjectAL/OpenAL/ALListener.m; sourceTree = "<group>"; };
+		8D53295019B2EC8A002A8D8A /* ALSoundSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALSoundSource.h; path = Libraries/ObjectAL/OpenAL/ALSoundSource.h; sourceTree = "<group>"; };
+		8D53295119B2EC8A002A8D8A /* ALSoundSourcePool.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALSoundSourcePool.h; path = Libraries/ObjectAL/OpenAL/ALSoundSourcePool.h; sourceTree = "<group>"; };
+		8D53295219B2EC8A002A8D8A /* ALSoundSourcePool.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALSoundSourcePool.m; path = Libraries/ObjectAL/OpenAL/ALSoundSourcePool.m; sourceTree = "<group>"; };
+		8D53295419B2EC8A002A8D8A /* ALSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALSource.h; path = Libraries/ObjectAL/OpenAL/ALSource.h; sourceTree = "<group>"; };
+		8D53295519B2EC8A002A8D8A /* ALSource.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALSource.m; path = Libraries/ObjectAL/OpenAL/ALSource.m; sourceTree = "<group>"; };
+		8D53295719B2EC8A002A8D8A /* ALTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALTypes.h; path = Libraries/ObjectAL/OpenAL/ALTypes.h; sourceTree = "<group>"; };
+		8D53295819B2EC8A002A8D8A /* ALWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ALWrapper.h; path = Libraries/ObjectAL/OpenAL/ALWrapper.h; sourceTree = "<group>"; };
+		8D53295919B2EC8A002A8D8A /* ALWrapper.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ALWrapper.m; path = Libraries/ObjectAL/OpenAL/ALWrapper.m; sourceTree = "<group>"; };
+		8D53295B19B2EC8A002A8D8A /* OpenALManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OpenALManager.h; path = Libraries/ObjectAL/OpenAL/OpenALManager.h; sourceTree = "<group>"; };
+		8D53295C19B2EC8A002A8D8A /* OpenALManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OpenALManager.m; path = Libraries/ObjectAL/OpenAL/OpenALManager.m; sourceTree = "<group>"; };
+		8D53295F19B2EC8A002A8D8A /* OALAudioSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAudioSession.h; path = Libraries/ObjectAL/Session/OALAudioSession.h; sourceTree = "<group>"; };
+		8D53296019B2EC8A002A8D8A /* OALAudioSession.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAudioSession.m; path = Libraries/ObjectAL/Session/OALAudioSession.m; sourceTree = "<group>"; };
+		8D53296219B2EC8A002A8D8A /* OALSuspendHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALSuspendHandler.h; path = Libraries/ObjectAL/Session/OALSuspendHandler.h; sourceTree = "<group>"; };
+		8D53296319B2EC8A002A8D8A /* OALSuspendHandler.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALSuspendHandler.m; path = Libraries/ObjectAL/Session/OALSuspendHandler.m; sourceTree = "<group>"; };
+		8D53296619B2EC8A002A8D8A /* ARCSafe_MemMgmt.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ARCSafe_MemMgmt.h; path = Libraries/ObjectAL/Support/ARCSafe_MemMgmt.h; sourceTree = "<group>"; };
+		8D53296719B2EC8A002A8D8A /* IOSVersion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = IOSVersion.h; path = Libraries/ObjectAL/Support/IOSVersion.h; sourceTree = "<group>"; };
+		8D53296819B2EC8A002A8D8A /* IOSVersion.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = IOSVersion.m; path = Libraries/ObjectAL/Support/IOSVersion.m; sourceTree = "<group>"; };
+		8D53296A19B2EC8A002A8D8A /* mach_timing.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = mach_timing.c; path = Libraries/ObjectAL/Support/mach_timing.c; sourceTree = "<group>"; };
+		8D53296C19B2EC8A002A8D8A /* mach_timing.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = mach_timing.h; path = Libraries/ObjectAL/Support/mach_timing.h; sourceTree = "<group>"; };
+		8D53296D19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSMutableArray+WeakReferences.h"; path = "Libraries/ObjectAL/Support/NSMutableArray+WeakReferences.h"; sourceTree = "<group>"; };
+		8D53296E19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "NSMutableArray+WeakReferences.m"; path = "Libraries/ObjectAL/Support/NSMutableArray+WeakReferences.m"; sourceTree = "<group>"; };
+		8D53297019B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "NSMutableDictionary+WeakReferences.h"; path = "Libraries/ObjectAL/Support/NSMutableDictionary+WeakReferences.h"; sourceTree = "<group>"; };
+		8D53297119B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "NSMutableDictionary+WeakReferences.m"; path = "Libraries/ObjectAL/Support/NSMutableDictionary+WeakReferences.m"; sourceTree = "<group>"; };
+		8D53297319B2EC8A002A8D8A /* OALAudioFile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALAudioFile.h; path = Libraries/ObjectAL/Support/OALAudioFile.h; sourceTree = "<group>"; };
+		8D53297419B2EC8A002A8D8A /* OALAudioFile.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALAudioFile.m; path = Libraries/ObjectAL/Support/OALAudioFile.m; sourceTree = "<group>"; };
+		8D53297619B2EC8A002A8D8A /* OALNotifications.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALNotifications.h; path = Libraries/ObjectAL/Support/OALNotifications.h; sourceTree = "<group>"; };
+		8D53297719B2EC8A002A8D8A /* OALTools.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = OALTools.h; path = Libraries/ObjectAL/Support/OALTools.h; sourceTree = "<group>"; };
+		8D53297819B2EC8A002A8D8A /* OALTools.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = OALTools.m; path = Libraries/ObjectAL/Support/OALTools.m; sourceTree = "<group>"; };
+		8D53297A19B2EC8A002A8D8A /* ObjectALMacros.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ObjectALMacros.h; path = Libraries/ObjectAL/Support/ObjectALMacros.h; sourceTree = "<group>"; };
+		8D53297B19B2EC8A002A8D8A /* SynthesizeSingleton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SynthesizeSingleton.h; path = Libraries/ObjectAL/Support/SynthesizeSingleton.h; sourceTree = "<group>"; };
+		8D53297D19B2EC8A002A8D8A /* CCButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCButton.h; path = "Libraries/cocos2d-ui/CCButton.h"; sourceTree = "<group>"; };
+		8D53297E19B2EC8A002A8D8A /* CCButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCButton.m; path = "Libraries/cocos2d-ui/CCButton.m"; sourceTree = "<group>"; };
+		8D53298019B2EC8A002A8D8A /* CCControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCControl.h; path = "Libraries/cocos2d-ui/CCControl.h"; sourceTree = "<group>"; };
+		8D53298119B2EC8A002A8D8A /* CCControl.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCControl.m; path = "Libraries/cocos2d-ui/CCControl.m"; sourceTree = "<group>"; };
+		8D53298319B2EC8A002A8D8A /* CCControlSubclass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCControlSubclass.h; path = "Libraries/cocos2d-ui/CCControlSubclass.h"; sourceTree = "<group>"; };
+		8D53298419B2EC8B002A8D8A /* CCControlTextureFactory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCControlTextureFactory.h; path = "Libraries/cocos2d-ui/CCControlTextureFactory.h"; sourceTree = "<group>"; };
+		8D53298519B2EC8B002A8D8A /* CCControlTextureFactory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCControlTextureFactory.m; path = "Libraries/cocos2d-ui/CCControlTextureFactory.m"; sourceTree = "<group>"; };
+		8D53298719B2EC8B002A8D8A /* CCScrollView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCScrollView.h; path = "Libraries/cocos2d-ui/CCScrollView.h"; sourceTree = "<group>"; };
+		8D53298819B2EC8B002A8D8A /* CCScrollView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCScrollView.m; path = "Libraries/cocos2d-ui/CCScrollView.m"; sourceTree = "<group>"; };
+		8D53298A19B2EC8B002A8D8A /* CCSlider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCSlider.h; path = "Libraries/cocos2d-ui/CCSlider.h"; sourceTree = "<group>"; };
+		8D53298B19B2EC8B002A8D8A /* CCSlider.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCSlider.m; path = "Libraries/cocos2d-ui/CCSlider.m"; sourceTree = "<group>"; };
+		8D53298D19B2EC8B002A8D8A /* CCTableView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTableView.h; path = "Libraries/cocos2d-ui/CCTableView.h"; sourceTree = "<group>"; };
+		8D53298E19B2EC8B002A8D8A /* CCTableView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTableView.m; path = "Libraries/cocos2d-ui/CCTableView.m"; sourceTree = "<group>"; };
+		8D53299019B2EC8B002A8D8A /* CCTextField.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCTextField.h; path = "Libraries/cocos2d-ui/CCTextField.h"; sourceTree = "<group>"; };
+		8D53299119B2EC8B002A8D8A /* CCTextField.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCTextField.m; path = "Libraries/cocos2d-ui/CCTextField.m"; sourceTree = "<group>"; };
+		8D53299319B2EC8B002A8D8A /* cocos2d-ui.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "cocos2d-ui.h"; path = "Libraries/cocos2d-ui/cocos2d-ui.h"; sourceTree = "<group>"; };
+		8D53299519B2EC8B002A8D8A /* CCAnimationManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCAnimationManager.h; path = Libraries/CCBReader/CCAnimationManager.h; sourceTree = "<group>"; };
+		8D53299619B2EC8B002A8D8A /* CCAnimationManager_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCAnimationManager_Private.h; path = Libraries/CCBReader/CCAnimationManager_Private.h; sourceTree = "<group>"; };
+		8D53299719B2EC8B002A8D8A /* CCAnimationManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCAnimationManager.m; path = Libraries/CCBReader/CCAnimationManager.m; sourceTree = "<group>"; };
+		8D53299919B2EC8B002A8D8A /* CCBAnimationManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBAnimationManager.h; path = Libraries/CCBReader/CCBAnimationManager.h; sourceTree = "<group>"; };
+		8D53299A19B2EC8B002A8D8A /* CCBAnimationManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCBAnimationManager.m; path = Libraries/CCBReader/CCBAnimationManager.m; sourceTree = "<group>"; };
+		8D53299C19B2EC8B002A8D8A /* CCBKeyframe.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBKeyframe.h; path = Libraries/CCBReader/CCBKeyframe.h; sourceTree = "<group>"; };
+		8D53299D19B2EC8B002A8D8A /* CCBKeyframe.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCBKeyframe.m; path = Libraries/CCBReader/CCBKeyframe.m; sourceTree = "<group>"; };
+		8D53299F19B2EC8B002A8D8A /* CCBReader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBReader.h; path = Libraries/CCBReader/CCBReader.h; sourceTree = "<group>"; };
+		8D5329A019B2EC8B002A8D8A /* CCBReader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCBReader.m; path = Libraries/CCBReader/CCBReader.m; sourceTree = "<group>"; };
+		8D5329A219B2EC8B002A8D8A /* CCBSequence.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBSequence.h; path = Libraries/CCBReader/CCBSequence.h; sourceTree = "<group>"; };
+		8D5329A319B2EC8C002A8D8A /* CCBsequence.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCBsequence.m; path = Libraries/CCBReader/CCBsequence.m; sourceTree = "<group>"; };
+		8D5329A519B2EC8C002A8D8A /* CCBSequenceProperty.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBSequenceProperty.h; path = Libraries/CCBReader/CCBSequenceProperty.h; sourceTree = "<group>"; };
+		8D5329A619B2EC8C002A8D8A /* CCBSequenceProperty.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCBSequenceProperty.m; path = Libraries/CCBReader/CCBSequenceProperty.m; sourceTree = "<group>"; };
+		8D5329A819B2EC8C002A8D8A /* CCBLocalizationManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBLocalizationManager.h; path = Libraries/CCBReader/CCBLocalizationManager.h; sourceTree = "<group>"; };
+		8D5329A919B2EC8C002A8D8A /* CCBLocalizationManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = CCBLocalizationManager.m; path = Libraries/CCBReader/CCBLocalizationManager.m; sourceTree = "<group>"; };
+		8D5329AB19B2EC8C002A8D8A /* CCBuilderReader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBuilderReader.h; path = Libraries/CCBReader/CCBuilderReader.h; sourceTree = "<group>"; };
+		8D5329AC19B2EC8C002A8D8A /* CCBReader_Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CCBReader_Private.h; path = Libraries/CCBReader/CCBReader_Private.h; sourceTree = "<group>"; };
+		8D5329AD19B2EC8C002A8D8A /* LICENSE_CCBReader.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE_CCBReader.txt; path = Libraries/LICENSE_CCBReader.txt; sourceTree = "<group>"; };
+		8D5329B319B2EC8C002A8D8A /* chipmunk.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = chipmunk.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/chipmunk.h; sourceTree = "<group>"; };
+		8D5329B419B2EC8C002A8D8A /* chipmunk_ffi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = chipmunk_ffi.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/chipmunk_ffi.h; sourceTree = "<group>"; };
+		8D5329B519B2EC8C002A8D8A /* chipmunk_private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = chipmunk_private.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/chipmunk_private.h; sourceTree = "<group>"; };
+		8D5329B619B2EC8C002A8D8A /* chipmunk_types.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = chipmunk_types.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/chipmunk_types.h; sourceTree = "<group>"; };
+		8D5329B719B2EC8C002A8D8A /* chipmunk_unsafe.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = chipmunk_unsafe.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/chipmunk_unsafe.h; sourceTree = "<group>"; };
+		8D5329B819B2EC8C002A8D8A /* cpArbiter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpArbiter.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpArbiter.h; sourceTree = "<group>"; };
+		8D5329B919B2EC8C002A8D8A /* cpBB.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpBB.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpBB.h; sourceTree = "<group>"; };
+		8D5329BA19B2EC8C002A8D8A /* cpBody.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpBody.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpBody.h; sourceTree = "<group>"; };
+		8D5329BB19B2EC8C002A8D8A /* cpConstraint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpConstraint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpConstraint.h; sourceTree = "<group>"; };
+		8D5329BC19B2EC8C002A8D8A /* cpDampedRotarySpring.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpDampedRotarySpring.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpDampedRotarySpring.h; sourceTree = "<group>"; };
+		8D5329BD19B2EC8C002A8D8A /* cpDampedSpring.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpDampedSpring.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpDampedSpring.h; sourceTree = "<group>"; };
+		8D5329BE19B2EC8C002A8D8A /* cpGearJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpGearJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpGearJoint.h; sourceTree = "<group>"; };
+		8D5329BF19B2EC8C002A8D8A /* cpGrooveJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpGrooveJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpGrooveJoint.h; sourceTree = "<group>"; };
+		8D5329C019B2EC8C002A8D8A /* cpPinJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpPinJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpPinJoint.h; sourceTree = "<group>"; };
+		8D5329C119B2EC8C002A8D8A /* cpPivotJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpPivotJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpPivotJoint.h; sourceTree = "<group>"; };
+		8D5329C219B2EC8C002A8D8A /* cpPolyShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpPolyShape.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpPolyShape.h; sourceTree = "<group>"; };
+		8D5329C319B2EC8C002A8D8A /* cpRatchetJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpRatchetJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpRatchetJoint.h; sourceTree = "<group>"; };
+		8D5329C419B2EC8C002A8D8A /* cpRotaryLimitJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpRotaryLimitJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpRotaryLimitJoint.h; sourceTree = "<group>"; };
+		8D5329C519B2EC8C002A8D8A /* cpShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpShape.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpShape.h; sourceTree = "<group>"; };
+		8D5329C619B2EC8C002A8D8A /* cpSimpleMotor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpSimpleMotor.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpSimpleMotor.h; sourceTree = "<group>"; };
+		8D5329C719B2EC8C002A8D8A /* cpSlideJoint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpSlideJoint.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpSlideJoint.h; sourceTree = "<group>"; };
+		8D5329C819B2EC8C002A8D8A /* cpSpace.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpSpace.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpSpace.h; sourceTree = "<group>"; };
+		8D5329C919B2EC8C002A8D8A /* cpSpatialIndex.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpSpatialIndex.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpSpatialIndex.h; sourceTree = "<group>"; };
+		8D5329CA19B2EC8C002A8D8A /* cpTransform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpTransform.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpTransform.h; sourceTree = "<group>"; };
+		8D5329CB19B2EC8C002A8D8A /* cpVect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = cpVect.h; path = Libraries/Chipmunk/chipmunk/include/chipmunk/cpVect.h; sourceTree = "<group>"; };
+		8D5329CD19B2EC8C002A8D8A /* chipmunk.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = chipmunk.c; path = Libraries/Chipmunk/chipmunk/src/chipmunk.c; sourceTree = "<group>"; };
+		8D5329CF19B2EC8C002A8D8A /* cpArbiter.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpArbiter.c; path = Libraries/Chipmunk/chipmunk/src/cpArbiter.c; sourceTree = "<group>"; };
+		8D5329D119B2EC8C002A8D8A /* cpArray.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpArray.c; path = Libraries/Chipmunk/chipmunk/src/cpArray.c; sourceTree = "<group>"; };
+		8D5329D319B2EC8C002A8D8A /* cpBBTree.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpBBTree.c; path = Libraries/Chipmunk/chipmunk/src/cpBBTree.c; sourceTree = "<group>"; };
+		8D5329D519B2EC8C002A8D8A /* cpBody.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpBody.c; path = Libraries/Chipmunk/chipmunk/src/cpBody.c; sourceTree = "<group>"; };
+		8D5329D719B2EC8C002A8D8A /* cpCollision.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpCollision.c; path = Libraries/Chipmunk/chipmunk/src/cpCollision.c; sourceTree = "<group>"; };
+		8D5329D919B2EC8C002A8D8A /* cpConstraint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpConstraint.c; path = Libraries/Chipmunk/chipmunk/src/cpConstraint.c; sourceTree = "<group>"; };
+		8D5329DB19B2EC8C002A8D8A /* cpDampedRotarySpring.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpDampedRotarySpring.c; path = Libraries/Chipmunk/chipmunk/src/cpDampedRotarySpring.c; sourceTree = "<group>"; };
+		8D5329DD19B2EC8C002A8D8A /* cpDampedSpring.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpDampedSpring.c; path = Libraries/Chipmunk/chipmunk/src/cpDampedSpring.c; sourceTree = "<group>"; };
+		8D5329DF19B2EC8C002A8D8A /* cpGearJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpGearJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpGearJoint.c; sourceTree = "<group>"; };
+		8D5329E119B2EC8C002A8D8A /* cpGrooveJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpGrooveJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpGrooveJoint.c; sourceTree = "<group>"; };
+		8D5329E319B2EC8C002A8D8A /* cpHashSet.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpHashSet.c; path = Libraries/Chipmunk/chipmunk/src/cpHashSet.c; sourceTree = "<group>"; };
+		8D5329E519B2EC8C002A8D8A /* cpPinJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpPinJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpPinJoint.c; sourceTree = "<group>"; };
+		8D5329E719B2EC8C002A8D8A /* cpPivotJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpPivotJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpPivotJoint.c; sourceTree = "<group>"; };
+		8D5329E919B2EC8C002A8D8A /* cpPolyShape.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpPolyShape.c; path = Libraries/Chipmunk/chipmunk/src/cpPolyShape.c; sourceTree = "<group>"; };
+		8D5329EB19B2EC8C002A8D8A /* cpRatchetJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpRatchetJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpRatchetJoint.c; sourceTree = "<group>"; };
+		8D5329ED19B2EC8C002A8D8A /* cpRotaryLimitJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpRotaryLimitJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpRotaryLimitJoint.c; sourceTree = "<group>"; };
+		8D5329EF19B2EC8C002A8D8A /* cpShape.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpShape.c; path = Libraries/Chipmunk/chipmunk/src/cpShape.c; sourceTree = "<group>"; };
+		8D5329F119B2EC8C002A8D8A /* cpSimpleMotor.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSimpleMotor.c; path = Libraries/Chipmunk/chipmunk/src/cpSimpleMotor.c; sourceTree = "<group>"; };
+		8D5329F319B2EC8C002A8D8A /* cpSlideJoint.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSlideJoint.c; path = Libraries/Chipmunk/chipmunk/src/cpSlideJoint.c; sourceTree = "<group>"; };
+		8D5329F519B2EC8C002A8D8A /* cpSpace.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpace.c; path = Libraries/Chipmunk/chipmunk/src/cpSpace.c; sourceTree = "<group>"; };
+		8D5329F719B2EC8C002A8D8A /* cpSpaceComponent.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpaceComponent.c; path = Libraries/Chipmunk/chipmunk/src/cpSpaceComponent.c; sourceTree = "<group>"; };
+		8D5329F919B2EC8C002A8D8A /* cpSpaceDebug.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpaceDebug.c; path = Libraries/Chipmunk/chipmunk/src/cpSpaceDebug.c; sourceTree = "<group>"; };
+		8D5329FB19B2EC8C002A8D8A /* cpSpaceHash.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpaceHash.c; path = Libraries/Chipmunk/chipmunk/src/cpSpaceHash.c; sourceTree = "<group>"; };
+		8D5329FD19B2EC8C002A8D8A /* cpSpaceQuery.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpaceQuery.c; path = Libraries/Chipmunk/chipmunk/src/cpSpaceQuery.c; sourceTree = "<group>"; };
+		8D5329FF19B2EC8C002A8D8A /* cpSpaceStep.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpaceStep.c; path = Libraries/Chipmunk/chipmunk/src/cpSpaceStep.c; sourceTree = "<group>"; };
+		8D532A0119B2EC8C002A8D8A /* cpSpatialIndex.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSpatialIndex.c; path = Libraries/Chipmunk/chipmunk/src/cpSpatialIndex.c; sourceTree = "<group>"; };
+		8D532A0319B2EC8C002A8D8A /* cpSweep1D.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cpSweep1D.c; path = Libraries/Chipmunk/chipmunk/src/cpSweep1D.c; sourceTree = "<group>"; };
+		8D532A0519B2EC8C002A8D8A /* prime.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = prime.h; path = Libraries/Chipmunk/chipmunk/src/prime.h; sourceTree = "<group>"; };
+		8D532A0919B2EC8C002A8D8A /* ChipmunkBody.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ChipmunkBody.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ChipmunkBody.h; sourceTree = "<group>"; };
+		8D532A0A19B2EC8C002A8D8A /* ChipmunkConstraint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ChipmunkConstraint.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ChipmunkConstraint.h; sourceTree = "<group>"; };
+		8D532A0B19B2EC8C002A8D8A /* ChipmunkExtras.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ChipmunkExtras.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ChipmunkExtras.h; sourceTree = "<group>"; };
+		8D532A0C19B2EC8C002A8D8A /* ChipmunkMultiGrab.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ChipmunkMultiGrab.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ChipmunkMultiGrab.h; sourceTree = "<group>"; };
+		8D532A0D19B2EC8C002A8D8A /* ChipmunkShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ChipmunkShape.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ChipmunkShape.h; sourceTree = "<group>"; };
+		8D532A0E19B2EC8C002A8D8A /* ChipmunkSpace.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ChipmunkSpace.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ChipmunkSpace.h; sourceTree = "<group>"; };
+		8D532A0F19B2EC8C002A8D8A /* ObjectiveChipmunk.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ObjectiveChipmunk.h; path = Libraries/Chipmunk/objectivec/include/ObjectiveChipmunk/ObjectiveChipmunk.h; sourceTree = "<group>"; };
+		8D532A1119B2EC8C002A8D8A /* ChipmunkBody.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ChipmunkBody.m; path = Libraries/Chipmunk/objectivec/src/ChipmunkBody.m; sourceTree = "<group>"; };
+		8D532A1319B2EC8C002A8D8A /* ChipmunkConstraint.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ChipmunkConstraint.m; path = Libraries/Chipmunk/objectivec/src/ChipmunkConstraint.m; sourceTree = "<group>"; };
+		8D532A1519B2EC8C002A8D8A /* ChipmunkMultiGrab.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ChipmunkMultiGrab.m; path = Libraries/Chipmunk/objectivec/src/ChipmunkMultiGrab.m; sourceTree = "<group>"; };
+		8D532A1719B2EC8C002A8D8A /* ChipmunkShape.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ChipmunkShape.m; path = Libraries/Chipmunk/objectivec/src/ChipmunkShape.m; sourceTree = "<group>"; };
+		8D532A1919B2EC8C002A8D8A /* ChipmunkSpace.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ChipmunkSpace.m; path = Libraries/Chipmunk/objectivec/src/ChipmunkSpace.m; sourceTree = "<group>"; };
+		8D532A1B19B2EC8C002A8D8A /* LICENSE_Chipmunk.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE_Chipmunk.txt; path = Libraries/LICENSE_Chipmunk.txt; sourceTree = "<group>"; };
+		8D532A1E19B2EC8C002A8D8A /* Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Prefix.pch; path = "Supporting Files/Prefix.pch"; sourceTree = "<group>"; };
+		8D532A1F19B2EC8C002A8D8A /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = main.m; path = "Supporting Files/main.m"; sourceTree = "<group>"; };
+		8D532A2219B2EC8C002A8D8A /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = Classes/AppDelegate.h; sourceTree = "<group>"; };
+		8D532A2319B2EC8C002A8D8A /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = Classes/AppDelegate.m; sourceTree = "<group>"; };
+		8D532A2519B2EC8C002A8D8A /* HelloWorldScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HelloWorldScene.h; path = Classes/HelloWorldScene.h; sourceTree = "<group>"; };
+		8D532A2619B2EC8C002A8D8A /* HelloWorldScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HelloWorldScene.m; path = Classes/HelloWorldScene.m; sourceTree = "<group>"; };
+		8D532A2819B2EC8C002A8D8A /* IntroScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = IntroScene.h; path = Classes/IntroScene.h; sourceTree = "<group>"; };
+		8D532A2919B2EC8C002A8D8A /* IntroScene.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = IntroScene.m; path = Classes/IntroScene.m; sourceTree = "<group>"; };
+		8D532A3319B2ECCA002A8D8A /* GamePlayScene.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = GamePlayScene.h; path = Classes/GamePlayScene.h; sourceTree = "<group>"; };
+		8D532A3419B2ECCA002A8D8A /* GamePlayScene.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = GamePlayScene.m; path = Classes/GamePlayScene.m; sourceTree = "<group>"; };
+		8D532A3719B2EDF0002A8D8A /* background-music-aac.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "background-music-aac.caf"; sourceTree = "<group>"; };
+		8D532A3819B2EDF0002A8D8A /* bg.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = bg.jpg; sourceTree = "<group>"; };
+		8D532A3919B2EDF0002A8D8A /* bg2-hd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bg2-hd.png"; sourceTree = "<group>"; };
+		8D532A3A19B2EDF0002A8D8A /* bg3-hd.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "bg3-hd.jpg"; sourceTree = "<group>"; };
+		8D532A3B19B2EDF0002A8D8A /* Hero-hd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Hero-hd.png"; sourceTree = "<group>"; };
+		8D532A3C19B2EDF0002A8D8A /* monster-hd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "monster-hd.png"; sourceTree = "<group>"; };
+		8D532A3D19B2EDF0002A8D8A /* monster.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = monster.png; sourceTree = "<group>"; };
+		8D532A3E19B2EDF0002A8D8A /* pew-pew-lei.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "pew-pew-lei.caf"; sourceTree = "<group>"; };
+		8D532A3F19B2EDF0002A8D8A /* player-hd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player-hd.png"; sourceTree = "<group>"; };
+		8D532A4019B2EDF0002A8D8A /* player.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player.png; sourceTree = "<group>"; };
+		8D532A4119B2EDF0002A8D8A /* projectile-hd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "projectile-hd.png"; sourceTree = "<group>"; };
+		8D532A4219B2EDF0002A8D8A /* projectile.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = projectile.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D5327A219B2EC87002A8D8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5327AD19B2EC88002A8D8A /* OpenAL.framework in Frameworks */,
+				8D5327B319B2EC88002A8D8A /* UIKit.framework in Frameworks */,
+				8D5327A919B2EC88002A8D8A /* QuartzCore.framework in Frameworks */,
+				8D5327B119B2EC88002A8D8A /* AVFoundation.framework in Frameworks */,
+				8D5327B719B2EC88002A8D8A /* CoreGraphics.framework in Frameworks */,
+				8D5327B919B2EC88002A8D8A /* CoreText.framework in Frameworks */,
+				8D5327AB19B2EC88002A8D8A /* OpenGLES.framework in Frameworks */,
+				8D5327B519B2EC88002A8D8A /* Foundation.framework in Frameworks */,
+				8D5327C119B2EC88002A8D8A /* libObjectiveChipmunk.a in Frameworks */,
+				8D5327BB19B2EC88002A8D8A /* GLKit.framework in Frameworks */,
+				8D5327AF19B2EC88002A8D8A /* AudioToolbox.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8D53279C19B2EC87002A8D8A = {
+			isa = PBXGroup;
+			children = (
+				8D5327C219B2EC88002A8D8A /* cc2d3_ruTest */,
+				8D5327A719B2EC88002A8D8A /* Frameworks */,
+				8D5327A619B2EC88002A8D8A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8D5327A619B2EC88002A8D8A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D5327A519B2EC88002A8D8A /* cc2d3_ruTest.app */,
+				8D5327BE19B2EC88002A8D8A /* libObjectiveChipmunk.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8D5327A719B2EC88002A8D8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8D5327A819B2EC88002A8D8A /* QuartzCore.framework */,
+				8D5327AA19B2EC88002A8D8A /* OpenGLES.framework */,
+				8D5327AC19B2EC88002A8D8A /* OpenAL.framework */,
+				8D5327AE19B2EC88002A8D8A /* AudioToolbox.framework */,
+				8D5327B019B2EC88002A8D8A /* AVFoundation.framework */,
+				8D5327B219B2EC88002A8D8A /* UIKit.framework */,
+				8D5327B419B2EC88002A8D8A /* Foundation.framework */,
+				8D5327B619B2EC88002A8D8A /* CoreGraphics.framework */,
+				8D5327B819B2EC88002A8D8A /* CoreText.framework */,
+				8D5327BA19B2EC88002A8D8A /* GLKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8D5327C219B2EC88002A8D8A /* cc2d3_ruTest */ = {
+			isa = PBXGroup;
+			children = (
+				8D5327C319B2EC88002A8D8A /* Resources */,
+				8D5327EC19B2EC88002A8D8A /* Libraries */,
+				8D532A2119B2EC8C002A8D8A /* Classes */,
+				8D532A1D19B2EC8C002A8D8A /* Supporting Files */,
+			);
+			path = cc2d3_ruTest;
+			sourceTree = "<group>";
+		};
+		8D5327C319B2EC88002A8D8A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A3619B2EDF0002A8D8A /* game */,
+				8D5327C419B2EC88002A8D8A /* Default.png */,
+				8D5327C619B2EC88002A8D8A /* Default@2x.png */,
+				8D5327C819B2EC88002A8D8A /* Default-568h@2x.png */,
+				8D5327CA19B2EC88002A8D8A /* Default-Landscape~ipad.png */,
+				8D5327E719B2EC88002A8D8A /* Info.plist */,
+				8D5327E819B2EC88002A8D8A /* iTunesArtwork */,
+				8D5327EA19B2EC88002A8D8A /* iTunesArtwork@2x */,
+				8D5327CC19B2EC88002A8D8A /* Icons */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		8D5327CC19B2EC88002A8D8A /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				8D5327CD19B2EC88002A8D8A /* Icon.png */,
+				8D5327CF19B2EC88002A8D8A /* Icon@2x.png */,
+				8D5327D119B2EC88002A8D8A /* Icon-72.png */,
+				8D5327D319B2EC88002A8D8A /* Icon-72@2x.png */,
+				8D5327D519B2EC88002A8D8A /* Icon-76.png */,
+				8D5327D719B2EC88002A8D8A /* Icon-76@2x.png */,
+				8D5327D919B2EC88002A8D8A /* Icon-120.png */,
+				8D5327DB19B2EC88002A8D8A /* Icon-iPad-Spotlight-iOS7@2x.png */,
+				8D5327DD19B2EC88002A8D8A /* Icon-Small-50.png */,
+				8D5327DF19B2EC88002A8D8A /* Icon-Small.png */,
+				8D5327E119B2EC88002A8D8A /* Icon-Small@2x.png */,
+				8D5327E319B2EC88002A8D8A /* Icon-Spotlight-iOS7.png */,
+				8D5327E519B2EC88002A8D8A /* Icon-Spotlight-iOS7@2x.png */,
+			);
+			name = Icons;
+			sourceTree = "<group>";
+		};
+		8D5327EC19B2EC88002A8D8A /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				8D53291D19B2EC8A002A8D8A /* LICENSE_cocos2d.txt */,
+				8D5329AD19B2EC8C002A8D8A /* LICENSE_CCBReader.txt */,
+				8D532A1B19B2EC8C002A8D8A /* LICENSE_Chipmunk.txt */,
+				8D5327ED19B2EC88002A8D8A /* cocos2d */,
+				8D53291F19B2EC8A002A8D8A /* ObjectAL */,
+				8D53297C19B2EC8A002A8D8A /* cocos2d-ui */,
+				8D5329AF19B2EC8C002A8D8A /* Chipmunk */,
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		8D5327ED19B2EC88002A8D8A /* cocos2d */ = {
+			isa = PBXGroup;
+			children = (
+				8D53284119B2EC88002A8D8A /* ccConfig.h */,
+				8D53284219B2EC88002A8D8A /* CCConfiguration.h */,
+				8D53284319B2EC88002A8D8A /* CCConfiguration.m */,
+				8D53284519B2EC88002A8D8A /* CCDirector_Private.h */,
+				8D53284619B2EC88002A8D8A /* CCDirector.h */,
+				8D53284719B2EC88002A8D8A /* CCDirector.m */,
+				8D53284D19B2EC88002A8D8A /* ccFPSImages.h */,
+				8D53284E19B2EC88002A8D8A /* ccFPSImages.m */,
+				8D53286219B2EC89002A8D8A /* ccMacros.h */,
+				8D53289319B2EC89002A8D8A /* CCProtocols.h */,
+				8D5328A319B2EC89002A8D8A /* CCScheduler.h */,
+				8D5328A419B2EC89002A8D8A /* CCScheduler.m */,
+				8D5328D119B2EC89002A8D8A /* ccTypes.h */,
+				8D5328D219B2EC89002A8D8A /* cocos2d.h */,
+				8D5328D319B2EC89002A8D8A /* cocos2d.m */,
+				8D5327EE19B2EC88002A8D8A /* Effects */,
+				8D5327F619B2EC88002A8D8A /* Misc Nodes */,
+				8D53281019B2EC88002A8D8A /* Renderer */,
+				8D53281919B2EC88002A8D8A /* Support */,
+				8D53281D19B2EC88002A8D8A /* Actions */,
+				8D53283719B2EC88002A8D8A /* Sprite & Animation Nodes */,
+				8D53284919B2EC88002A8D8A /* Draw Nodes */,
+				8D53285019B2EC88002A8D8A /* Label Nodes */,
+				8D53285B19B2EC89002A8D8A /* Layouts */,
+				8D53286619B2EC89002A8D8A /* Base Nodes */,
+				8D53286E19B2EC89002A8D8A /* Tile Map & Parallax Nodes */,
+				8D53287219B2EC89002A8D8A /* Particle Nodes */,
+				8D53288119B2EC89002A8D8A /* Physics */,
+				8D53289819B2EC89002A8D8A /* Touch & Mouse Handling */,
+				8D53289F19B2EC89002A8D8A /* Layers, Scenes, Transition Nodes */,
+				8D5328B619B2EC89002A8D8A /* Textures */,
+				8D5328D519B2EC89002A8D8A /* Platforms */,
+			);
+			name = cocos2d;
+			sourceTree = "<group>";
+		};
+		8D5327EE19B2EC88002A8D8A /* Effects */ = {
+			isa = PBXGroup;
+			children = (
+				8D5327EF19B2EC88002A8D8A /* CCEffect.h */,
+				8D5327F019B2EC88002A8D8A /* CCEffectBrightness.h */,
+				8D5327F119B2EC88002A8D8A /* CCEffectContrast.h */,
+				8D5327F219B2EC88002A8D8A /* CCEffectColor.h */,
+				8D5327F319B2EC88002A8D8A /* CCEffectColorPulse.h */,
+				8D5327F419B2EC88002A8D8A /* CCEffectGlow.h */,
+				8D5327F519B2EC88002A8D8A /* CCEffectPixellate.h */,
+				8D5327F819B2EC88002A8D8A /* CCEffectStack.h */,
+				8D5327F919B2EC88002A8D8A /* CCEffectTexture.h */,
+				8D5327FA19B2EC88002A8D8A /* CCEffect_Private.h */,
+				8D5327FB19B2EC88002A8D8A /* CCEffectStack_Private.h */,
+				8D5327FC19B2EC88002A8D8A /* CCEffect.m */,
+				8D5327FE19B2EC88002A8D8A /* CCEffectBrightness.m */,
+				8D53280019B2EC88002A8D8A /* CCEffectContrast.m */,
+				8D53280219B2EC88002A8D8A /* CCEffectColor.m */,
+				8D53280419B2EC88002A8D8A /* CCEffectColorPulse.m */,
+				8D53280619B2EC88002A8D8A /* CCEffectGlow.m */,
+				8D53280819B2EC88002A8D8A /* CCEffectPixellate.m */,
+				8D53280C19B2EC88002A8D8A /* CCEffectStack.m */,
+				8D53280E19B2EC88002A8D8A /* CCEffectTexture.m */,
+			);
+			name = Effects;
+			sourceTree = "<group>";
+		};
+		8D5327F619B2EC88002A8D8A /* Misc Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D5327F719B2EC88002A8D8A /* CCEffectNode.h */,
+				8D53280A19B2EC88002A8D8A /* CCEffectNode.m */,
+				8D53283E19B2EC88002A8D8A /* CCClippingNode.h */,
+				8D53283F19B2EC88002A8D8A /* CCClippingNode.m */,
+				8D53285819B2EC89002A8D8A /* CCNodeColor.h */,
+				8D53285919B2EC89002A8D8A /* CCNodeColor.m */,
+				8D53286319B2EC89002A8D8A /* CCMotionStreak.h */,
+				8D53286419B2EC89002A8D8A /* CCMotionStreak.m */,
+				8D53288F19B2EC89002A8D8A /* CCProgressNode_Private.h */,
+				8D53289019B2EC89002A8D8A /* CCProgressNode.h */,
+				8D53289119B2EC89002A8D8A /* CCProgressNode.m */,
+				8D53289419B2EC89002A8D8A /* CCRenderTexture.h */,
+				8D53289519B2EC89002A8D8A /* CCRenderTexture_Private.h */,
+				8D53289619B2EC89002A8D8A /* CCRenderTexture.m */,
+			);
+			name = "Misc Nodes";
+			sourceTree = "<group>";
+		};
+		8D53281019B2EC88002A8D8A /* Renderer */ = {
+			isa = PBXGroup;
+			children = (
+				8D53281119B2EC88002A8D8A /* CCRenderer.h */,
+				8D53281219B2EC88002A8D8A /* CCRenderer_Private.h */,
+				8D53281319B2EC88002A8D8A /* CCRenderer.m */,
+				8D53281519B2EC88002A8D8A /* CCShader.h */,
+				8D53281619B2EC88002A8D8A /* CCShader_Private.h */,
+				8D53281719B2EC88002A8D8A /* CCShader.m */,
+			);
+			name = Renderer;
+			sourceTree = "<group>";
+		};
+		8D53281919B2EC88002A8D8A /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				8D53281A19B2EC88002A8D8A /* CCCache.h */,
+				8D53281B19B2EC88002A8D8A /* CCCache.m */,
+				8D5328F619B2EC89002A8D8A /* base64.c */,
+				8D5328F819B2EC89002A8D8A /* base64.h */,
+				8D5328F919B2EC89002A8D8A /* CCFileUtils.h */,
+				8D5328FA19B2EC89002A8D8A /* CCFileUtils.m */,
+				8D5328FC19B2EC8A002A8D8A /* CCColor.h */,
+				8D5328FD19B2EC8A002A8D8A /* CCColor.m */,
+				8D53290319B2EC8A002A8D8A /* ccUtils.c */,
+				8D53290519B2EC8A002A8D8A /* ccUtils.h */,
+				8D53290D19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.h */,
+				8D53290E19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.m */,
+				8D53291019B2EC8A002A8D8A /* NSThread+performBlock.h */,
+				8D53291119B2EC8A002A8D8A /* NSThread+performBlock.m */,
+				8D53291A19B2EC8A002A8D8A /* ZipUtils.h */,
+				8D53291B19B2EC8A002A8D8A /* ZipUtils.m */,
+				8D5328FF19B2EC8A002A8D8A /* Profiling */,
+				8D53290619B2EC8A002A8D8A /* Math */,
+				8D53291319B2EC8A002A8D8A /* Image Support */,
+				8D53291719B2EC8A002A8D8A /* Data Structures */,
+			);
+			name = Support;
+			sourceTree = "<group>";
+		};
+		8D53281D19B2EC88002A8D8A /* Actions */ = {
+			isa = PBXGroup;
+			children = (
+				8D53281E19B2EC88002A8D8A /* CCAction.h */,
+				8D53281F19B2EC88002A8D8A /* CCAction.m */,
+				8D53282119B2EC88002A8D8A /* CCActionCatmullRom.h */,
+				8D53282219B2EC88002A8D8A /* CCActionCatmullRom.m */,
+				8D53282419B2EC88002A8D8A /* CCActionEase.h */,
+				8D53282519B2EC88002A8D8A /* CCActionEase.m */,
+				8D53282719B2EC88002A8D8A /* CCActionInstant.h */,
+				8D53282819B2EC88002A8D8A /* CCActionInstant.m */,
+				8D53282A19B2EC88002A8D8A /* CCActionInterval.h */,
+				8D53282B19B2EC88002A8D8A /* CCActionInterval.m */,
+				8D53282D19B2EC88002A8D8A /* CCActionManager.h */,
+				8D53282E19B2EC88002A8D8A /* CCActionManager_Private.h */,
+				8D53282F19B2EC88002A8D8A /* CCActionManager.m */,
+				8D53283119B2EC88002A8D8A /* CCActionProgressTimer.h */,
+				8D53283219B2EC88002A8D8A /* CCActionProgressTimer.m */,
+				8D53283419B2EC88002A8D8A /* CCActionTween.h */,
+				8D53283519B2EC88002A8D8A /* CCActionTween.m */,
+			);
+			name = Actions;
+			sourceTree = "<group>";
+		};
+		8D53283719B2EC88002A8D8A /* Sprite & Animation Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D53283819B2EC88002A8D8A /* CCAnimation.h */,
+				8D53283919B2EC88002A8D8A /* CCAnimation.m */,
+				8D53283B19B2EC88002A8D8A /* CCAnimationCache.h */,
+				8D53283C19B2EC88002A8D8A /* CCAnimationCache.m */,
+				8D5328A619B2EC89002A8D8A /* CCSprite_Private.h */,
+				8D5328A719B2EC89002A8D8A /* CCSprite.h */,
+				8D5328A819B2EC89002A8D8A /* CCSprite.m */,
+				8D5328AA19B2EC89002A8D8A /* CCSprite9Slice.h */,
+				8D5328AB19B2EC89002A8D8A /* CCSprite9Slice.m */,
+				8D5328AD19B2EC89002A8D8A /* CCSpriteBatchNode.h */,
+				8D5328AE19B2EC89002A8D8A /* CCSpriteBatchNode.m */,
+				8D5328B019B2EC89002A8D8A /* CCSpriteFrame.h */,
+				8D5328B119B2EC89002A8D8A /* CCSpriteFrame.m */,
+				8D5328B319B2EC89002A8D8A /* CCSpriteFrameCache.h */,
+				8D5328B419B2EC89002A8D8A /* CCSpriteFrameCache.m */,
+			);
+			name = "Sprite & Animation Nodes";
+			sourceTree = "<group>";
+		};
+		8D53284919B2EC88002A8D8A /* Draw Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D53284A19B2EC88002A8D8A /* CCDrawNode.h */,
+				8D53284B19B2EC88002A8D8A /* CCDrawNode.m */,
+			);
+			name = "Draw Nodes";
+			sourceTree = "<group>";
+		};
+		8D53285019B2EC88002A8D8A /* Label Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D53285119B2EC88002A8D8A /* CCLabelBMFont_Private.h */,
+				8D53285219B2EC88002A8D8A /* CCLabelBMFont.h */,
+				8D53285319B2EC89002A8D8A /* CCLabelBMFont.m */,
+				8D53285519B2EC89002A8D8A /* CCLabelTTF.h */,
+				8D53285619B2EC89002A8D8A /* CCLabelTTF.m */,
+			);
+			name = "Label Nodes";
+			sourceTree = "<group>";
+		};
+		8D53285B19B2EC89002A8D8A /* Layouts */ = {
+			isa = PBXGroup;
+			children = (
+				8D53285C19B2EC89002A8D8A /* CCLayout.h */,
+				8D53285D19B2EC89002A8D8A /* CCLayout.m */,
+				8D53285F19B2EC89002A8D8A /* CCLayoutBox.h */,
+				8D53286019B2EC89002A8D8A /* CCLayoutBox.m */,
+			);
+			name = Layouts;
+			sourceTree = "<group>";
+		};
+		8D53286619B2EC89002A8D8A /* Base Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D53286719B2EC89002A8D8A /* CCNode_Private.h */,
+				8D53286819B2EC89002A8D8A /* CCNode.h */,
+				8D53286919B2EC89002A8D8A /* CCNode.m */,
+				8D53286B19B2EC89002A8D8A /* CCNode+Debug.h */,
+				8D53286C19B2EC89002A8D8A /* CCNode+Debug.m */,
+			);
+			name = "Base Nodes";
+			sourceTree = "<group>";
+		};
+		8D53286E19B2EC89002A8D8A /* Tile Map & Parallax Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D53286F19B2EC89002A8D8A /* CCParallaxNode.h */,
+				8D53287019B2EC89002A8D8A /* CCParallaxNode.m */,
+				8D5328C119B2EC89002A8D8A /* CCTiledMap.h */,
+				8D5328C219B2EC89002A8D8A /* CCTiledMap.m */,
+				8D5328C419B2EC89002A8D8A /* CCTiledMapLayer_Private.h */,
+				8D5328C519B2EC89002A8D8A /* CCTiledMapLayer.h */,
+				8D5328C619B2EC89002A8D8A /* CCTiledMapLayer.m */,
+				8D5328C819B2EC89002A8D8A /* CCTiledMapObjectGroup.h */,
+				8D5328C919B2EC89002A8D8A /* CCTiledMapObjectGroup.m */,
+				8D5328CB19B2EC89002A8D8A /* CCTMXXMLParser.h */,
+				8D5328CC19B2EC89002A8D8A /* CCTMXXMLParser.m */,
+			);
+			name = "Tile Map & Parallax Nodes";
+			sourceTree = "<group>";
+		};
+		8D53287219B2EC89002A8D8A /* Particle Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D53287319B2EC89002A8D8A /* CCParticleBatchNode.h */,
+				8D53287419B2EC89002A8D8A /* CCParticleBatchNode.m */,
+				8D53287619B2EC89002A8D8A /* CCParticleExamples.h */,
+				8D53287719B2EC89002A8D8A /* CCParticleExamples.m */,
+				8D53287919B2EC89002A8D8A /* CCParticleSystem_Private.h */,
+				8D53287A19B2EC89002A8D8A /* CCParticleSystem.h */,
+				8D53287B19B2EC89002A8D8A /* CCParticleSystem.m */,
+				8D53287D19B2EC89002A8D8A /* CCParticleSystemBase_Private.h */,
+				8D53287E19B2EC89002A8D8A /* CCParticleSystemBase.h */,
+				8D53287F19B2EC89002A8D8A /* CCParticleSystemBase.m */,
+			);
+			name = "Particle Nodes";
+			sourceTree = "<group>";
+		};
+		8D53288119B2EC89002A8D8A /* Physics */ = {
+			isa = PBXGroup;
+			children = (
+				8D53288219B2EC89002A8D8A /* CCPhysics+ObjectiveChipmunk.h */,
+				8D53288319B2EC89002A8D8A /* CCPhysicsBody.h */,
+				8D53288419B2EC89002A8D8A /* CCPhysicsBody.m */,
+				8D53288619B2EC89002A8D8A /* CCPhysicsJoint.h */,
+				8D53288719B2EC89002A8D8A /* CCPhysicsJoint.m */,
+				8D53288919B2EC89002A8D8A /* CCPhysicsNode.h */,
+				8D53288A19B2EC89002A8D8A /* CCPhysicsNode.m */,
+				8D53288C19B2EC89002A8D8A /* CCPhysicsShape.h */,
+				8D53288D19B2EC89002A8D8A /* CCPhysicsShape.m */,
+			);
+			name = Physics;
+			sourceTree = "<group>";
+		};
+		8D53289819B2EC89002A8D8A /* Touch & Mouse Handling */ = {
+			isa = PBXGroup;
+			children = (
+				8D53289919B2EC89002A8D8A /* CCResponder.h */,
+				8D53289A19B2EC89002A8D8A /* CCResponder.m */,
+				8D53289C19B2EC89002A8D8A /* CCResponderManager.h */,
+				8D53289D19B2EC89002A8D8A /* CCResponderManager.m */,
+			);
+			name = "Touch & Mouse Handling";
+			sourceTree = "<group>";
+		};
+		8D53289F19B2EC89002A8D8A /* Layers, Scenes, Transition Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				8D5328A019B2EC89002A8D8A /* CCScene.h */,
+				8D5328A119B2EC89002A8D8A /* CCScene.m */,
+				8D5328CE19B2EC89002A8D8A /* CCTransition.h */,
+				8D5328CF19B2EC89002A8D8A /* CCTransition.m */,
+			);
+			name = "Layers, Scenes, Transition Nodes";
+			sourceTree = "<group>";
+		};
+		8D5328B619B2EC89002A8D8A /* Textures */ = {
+			isa = PBXGroup;
+			children = (
+				8D5328B719B2EC89002A8D8A /* CCTexture_Private.h */,
+				8D5328B819B2EC89002A8D8A /* CCTexture.h */,
+				8D5328B919B2EC89002A8D8A /* CCTexture.m */,
+				8D5328BB19B2EC89002A8D8A /* CCTextureCache.h */,
+				8D5328BC19B2EC89002A8D8A /* CCTextureCache.m */,
+				8D5328BE19B2EC89002A8D8A /* CCTexturePVR.h */,
+				8D5328BF19B2EC89002A8D8A /* CCTexturePVR.m */,
+			);
+			name = Textures;
+			sourceTree = "<group>";
+		};
+		8D5328D519B2EC89002A8D8A /* Platforms */ = {
+			isa = PBXGroup;
+			children = (
+				8D5328D619B2EC89002A8D8A /* CCGL.h */,
+				8D5328D719B2EC89002A8D8A /* CCNS.h */,
+				8D5328D819B2EC89002A8D8A /* iOS */,
+				8D5328E919B2EC89002A8D8A /* Mac */,
+			);
+			name = Platforms;
+			sourceTree = "<group>";
+		};
+		8D5328D819B2EC89002A8D8A /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				8D5328D919B2EC89002A8D8A /* CCDirectorIOS.h */,
+				8D5328DA19B2EC89002A8D8A /* CCDirectorIOS.m */,
+				8D5328DC19B2EC89002A8D8A /* CCES2Renderer.h */,
+				8D5328DD19B2EC89002A8D8A /* CCES2Renderer.m */,
+				8D5328DF19B2EC89002A8D8A /* CCESRenderer.h */,
+				8D5328E019B2EC89002A8D8A /* CCGLView.h */,
+				8D5328E119B2EC89002A8D8A /* CCGLView.m */,
+				8D5328E319B2EC89002A8D8A /* UITouch+CC.h */,
+				8D5328E419B2EC89002A8D8A /* UITouch+CC.m */,
+				8D5328E619B2EC89002A8D8A /* CCAppDelegate.h */,
+				8D5328E719B2EC89002A8D8A /* CCAppDelegate.m */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		8D5328E919B2EC89002A8D8A /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				8D5328EA19B2EC89002A8D8A /* CCDirectorMac.h */,
+				8D5328EB19B2EC89002A8D8A /* CCDirectorMac.m */,
+				8D5328ED19B2EC89002A8D8A /* CCGLView.h */,
+				8D5328EE19B2EC89002A8D8A /* CCGLView.m */,
+				8D5328F019B2EC89002A8D8A /* CCWindow.h */,
+				8D5328F119B2EC89002A8D8A /* CCWindow.m */,
+				8D5328F319B2EC89002A8D8A /* NSEvent+CC.h */,
+				8D5328F419B2EC89002A8D8A /* NSEvent+CC.m */,
+			);
+			name = Mac;
+			sourceTree = "<group>";
+		};
+		8D5328FF19B2EC8A002A8D8A /* Profiling */ = {
+			isa = PBXGroup;
+			children = (
+				8D53290019B2EC8A002A8D8A /* CCProfiling.h */,
+				8D53290119B2EC8A002A8D8A /* CCProfiling.m */,
+			);
+			name = Profiling;
+			sourceTree = "<group>";
+		};
+		8D53290619B2EC8A002A8D8A /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				8D53290719B2EC8A002A8D8A /* CCVertex.h */,
+				8D53290819B2EC8A002A8D8A /* CCVertex.m */,
+				8D53290A19B2EC8A002A8D8A /* CGPointExtension.h */,
+				8D53290B19B2EC8A002A8D8A /* CGPointExtension.m */,
+			);
+			name = Math;
+			sourceTree = "<group>";
+		};
+		8D53291319B2EC8A002A8D8A /* Image Support */ = {
+			isa = PBXGroup;
+			children = (
+				8D53291419B2EC8A002A8D8A /* TGAlib.h */,
+				8D53291519B2EC8A002A8D8A /* TGAlib.m */,
+			);
+			name = "Image Support";
+			sourceTree = "<group>";
+		};
+		8D53291719B2EC8A002A8D8A /* Data Structures */ = {
+			isa = PBXGroup;
+			children = (
+				8D53291819B2EC8A002A8D8A /* uthash.h */,
+				8D53291919B2EC8A002A8D8A /* utlist.h */,
+			);
+			name = "Data Structures";
+			sourceTree = "<group>";
+		};
+		8D53291F19B2EC8A002A8D8A /* ObjectAL */ = {
+			isa = PBXGroup;
+			children = (
+				8D53293819B2EC8A002A8D8A /* OALSimpleAudio.h */,
+				8D53293919B2EC8A002A8D8A /* OALSimpleAudio.m */,
+				8D53293B19B2EC8A002A8D8A /* ObjectAL.h */,
+				8D53293C19B2EC8A002A8D8A /* ObjectALConfig.h */,
+				8D53292019B2EC8A002A8D8A /* Actions */,
+				8D53292E19B2EC8A002A8D8A /* AudioTrack */,
+				8D53293D19B2EC8A002A8D8A /* OpenAL */,
+				8D53295E19B2EC8A002A8D8A /* Session */,
+				8D53296519B2EC8A002A8D8A /* Support */,
+			);
+			name = ObjectAL;
+			sourceTree = "<group>";
+		};
+		8D53292019B2EC8A002A8D8A /* Actions */ = {
+			isa = PBXGroup;
+			children = (
+				8D53292119B2EC8A002A8D8A /* OALAction+Private.h */,
+				8D53292219B2EC8A002A8D8A /* OALAction.h */,
+				8D53292319B2EC8A002A8D8A /* OALAction.m */,
+				8D53292519B2EC8A002A8D8A /* OALActionManager.h */,
+				8D53292619B2EC8A002A8D8A /* OALActionManager.m */,
+				8D53292819B2EC8A002A8D8A /* OALAudioActions.h */,
+				8D53292919B2EC8A002A8D8A /* OALAudioActions.m */,
+				8D53292B19B2EC8A002A8D8A /* OALUtilityActions.h */,
+				8D53292C19B2EC8A002A8D8A /* OALUtilityActions.m */,
+			);
+			name = Actions;
+			sourceTree = "<group>";
+		};
+		8D53292E19B2EC8A002A8D8A /* AudioTrack */ = {
+			isa = PBXGroup;
+			children = (
+				8D53292F19B2EC8A002A8D8A /* OALAudioTrack.h */,
+				8D53293019B2EC8A002A8D8A /* OALAudioTrack.m */,
+				8D53293219B2EC8A002A8D8A /* OALAudioTrackNotifications.h */,
+				8D53293319B2EC8A002A8D8A /* OALAudioTrackNotifications.m */,
+				8D53293519B2EC8A002A8D8A /* OALAudioTracks.h */,
+				8D53293619B2EC8A002A8D8A /* OALAudioTracks.m */,
+			);
+			name = AudioTrack;
+			sourceTree = "<group>";
+		};
+		8D53293D19B2EC8A002A8D8A /* OpenAL */ = {
+			isa = PBXGroup;
+			children = (
+				8D53293E19B2EC8A002A8D8A /* ALBuffer.h */,
+				8D53293F19B2EC8A002A8D8A /* ALBuffer.m */,
+				8D53294119B2EC8A002A8D8A /* ALCaptureDevice.h */,
+				8D53294219B2EC8A002A8D8A /* ALCaptureDevice.m */,
+				8D53294419B2EC8A002A8D8A /* ALChannelSource.h */,
+				8D53294519B2EC8A002A8D8A /* ALChannelSource.m */,
+				8D53294719B2EC8A002A8D8A /* ALContext.h */,
+				8D53294819B2EC8A002A8D8A /* ALContext.m */,
+				8D53294A19B2EC8A002A8D8A /* ALDevice.h */,
+				8D53294B19B2EC8A002A8D8A /* ALDevice.m */,
+				8D53294D19B2EC8A002A8D8A /* ALListener.h */,
+				8D53294E19B2EC8A002A8D8A /* ALListener.m */,
+				8D53295019B2EC8A002A8D8A /* ALSoundSource.h */,
+				8D53295119B2EC8A002A8D8A /* ALSoundSourcePool.h */,
+				8D53295219B2EC8A002A8D8A /* ALSoundSourcePool.m */,
+				8D53295419B2EC8A002A8D8A /* ALSource.h */,
+				8D53295519B2EC8A002A8D8A /* ALSource.m */,
+				8D53295719B2EC8A002A8D8A /* ALTypes.h */,
+				8D53295819B2EC8A002A8D8A /* ALWrapper.h */,
+				8D53295919B2EC8A002A8D8A /* ALWrapper.m */,
+				8D53295B19B2EC8A002A8D8A /* OpenALManager.h */,
+				8D53295C19B2EC8A002A8D8A /* OpenALManager.m */,
+			);
+			name = OpenAL;
+			sourceTree = "<group>";
+		};
+		8D53295E19B2EC8A002A8D8A /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				8D53295F19B2EC8A002A8D8A /* OALAudioSession.h */,
+				8D53296019B2EC8A002A8D8A /* OALAudioSession.m */,
+				8D53296219B2EC8A002A8D8A /* OALSuspendHandler.h */,
+				8D53296319B2EC8A002A8D8A /* OALSuspendHandler.m */,
+			);
+			name = Session;
+			sourceTree = "<group>";
+		};
+		8D53296519B2EC8A002A8D8A /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				8D53296619B2EC8A002A8D8A /* ARCSafe_MemMgmt.h */,
+				8D53296719B2EC8A002A8D8A /* IOSVersion.h */,
+				8D53296819B2EC8A002A8D8A /* IOSVersion.m */,
+				8D53296A19B2EC8A002A8D8A /* mach_timing.c */,
+				8D53296C19B2EC8A002A8D8A /* mach_timing.h */,
+				8D53296D19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.h */,
+				8D53296E19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.m */,
+				8D53297019B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.h */,
+				8D53297119B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.m */,
+				8D53297319B2EC8A002A8D8A /* OALAudioFile.h */,
+				8D53297419B2EC8A002A8D8A /* OALAudioFile.m */,
+				8D53297619B2EC8A002A8D8A /* OALNotifications.h */,
+				8D53297719B2EC8A002A8D8A /* OALTools.h */,
+				8D53297819B2EC8A002A8D8A /* OALTools.m */,
+				8D53297A19B2EC8A002A8D8A /* ObjectALMacros.h */,
+				8D53297B19B2EC8A002A8D8A /* SynthesizeSingleton.h */,
+			);
+			name = Support;
+			sourceTree = "<group>";
+		};
+		8D53297C19B2EC8A002A8D8A /* cocos2d-ui */ = {
+			isa = PBXGroup;
+			children = (
+				8D53297D19B2EC8A002A8D8A /* CCButton.h */,
+				8D53297E19B2EC8A002A8D8A /* CCButton.m */,
+				8D53298019B2EC8A002A8D8A /* CCControl.h */,
+				8D53298119B2EC8A002A8D8A /* CCControl.m */,
+				8D53298319B2EC8A002A8D8A /* CCControlSubclass.h */,
+				8D53298419B2EC8B002A8D8A /* CCControlTextureFactory.h */,
+				8D53298519B2EC8B002A8D8A /* CCControlTextureFactory.m */,
+				8D53298719B2EC8B002A8D8A /* CCScrollView.h */,
+				8D53298819B2EC8B002A8D8A /* CCScrollView.m */,
+				8D53298A19B2EC8B002A8D8A /* CCSlider.h */,
+				8D53298B19B2EC8B002A8D8A /* CCSlider.m */,
+				8D53298D19B2EC8B002A8D8A /* CCTableView.h */,
+				8D53298E19B2EC8B002A8D8A /* CCTableView.m */,
+				8D53299019B2EC8B002A8D8A /* CCTextField.h */,
+				8D53299119B2EC8B002A8D8A /* CCTextField.m */,
+				8D53299319B2EC8B002A8D8A /* cocos2d-ui.h */,
+				8D53299419B2EC8B002A8D8A /* CCBReader */,
+			);
+			name = "cocos2d-ui";
+			sourceTree = "<group>";
+		};
+		8D53299419B2EC8B002A8D8A /* CCBReader */ = {
+			isa = PBXGroup;
+			children = (
+				8D53299519B2EC8B002A8D8A /* CCAnimationManager.h */,
+				8D53299619B2EC8B002A8D8A /* CCAnimationManager_Private.h */,
+				8D53299719B2EC8B002A8D8A /* CCAnimationManager.m */,
+				8D53299919B2EC8B002A8D8A /* CCBAnimationManager.h */,
+				8D53299A19B2EC8B002A8D8A /* CCBAnimationManager.m */,
+				8D53299C19B2EC8B002A8D8A /* CCBKeyframe.h */,
+				8D53299D19B2EC8B002A8D8A /* CCBKeyframe.m */,
+				8D53299F19B2EC8B002A8D8A /* CCBReader.h */,
+				8D5329A019B2EC8B002A8D8A /* CCBReader.m */,
+				8D5329A219B2EC8B002A8D8A /* CCBSequence.h */,
+				8D5329A319B2EC8C002A8D8A /* CCBsequence.m */,
+				8D5329A519B2EC8C002A8D8A /* CCBSequenceProperty.h */,
+				8D5329A619B2EC8C002A8D8A /* CCBSequenceProperty.m */,
+				8D5329A819B2EC8C002A8D8A /* CCBLocalizationManager.h */,
+				8D5329A919B2EC8C002A8D8A /* CCBLocalizationManager.m */,
+				8D5329AB19B2EC8C002A8D8A /* CCBuilderReader.h */,
+				8D5329AC19B2EC8C002A8D8A /* CCBReader_Private.h */,
+			);
+			name = CCBReader;
+			sourceTree = "<group>";
+		};
+		8D5329AF19B2EC8C002A8D8A /* Chipmunk */ = {
+			isa = PBXGroup;
+			children = (
+				8D5329B019B2EC8C002A8D8A /* chipmunk */,
+				8D532A0619B2EC8C002A8D8A /* objectivec */,
+			);
+			name = Chipmunk;
+			sourceTree = "<group>";
+		};
+		8D5329B019B2EC8C002A8D8A /* chipmunk */ = {
+			isa = PBXGroup;
+			children = (
+				8D5329B119B2EC8C002A8D8A /* include */,
+				8D5329CC19B2EC8C002A8D8A /* src */,
+			);
+			name = chipmunk;
+			sourceTree = "<group>";
+		};
+		8D5329B119B2EC8C002A8D8A /* include */ = {
+			isa = PBXGroup;
+			children = (
+				8D5329B219B2EC8C002A8D8A /* chipmunk */,
+			);
+			name = include;
+			sourceTree = "<group>";
+		};
+		8D5329B219B2EC8C002A8D8A /* chipmunk */ = {
+			isa = PBXGroup;
+			children = (
+				8D5329B319B2EC8C002A8D8A /* chipmunk.h */,
+				8D5329B419B2EC8C002A8D8A /* chipmunk_ffi.h */,
+				8D5329B519B2EC8C002A8D8A /* chipmunk_private.h */,
+				8D5329B619B2EC8C002A8D8A /* chipmunk_types.h */,
+				8D5329B719B2EC8C002A8D8A /* chipmunk_unsafe.h */,
+				8D5329B819B2EC8C002A8D8A /* cpArbiter.h */,
+				8D5329B919B2EC8C002A8D8A /* cpBB.h */,
+				8D5329BA19B2EC8C002A8D8A /* cpBody.h */,
+				8D5329BB19B2EC8C002A8D8A /* cpConstraint.h */,
+				8D5329BC19B2EC8C002A8D8A /* cpDampedRotarySpring.h */,
+				8D5329BD19B2EC8C002A8D8A /* cpDampedSpring.h */,
+				8D5329BE19B2EC8C002A8D8A /* cpGearJoint.h */,
+				8D5329BF19B2EC8C002A8D8A /* cpGrooveJoint.h */,
+				8D5329C019B2EC8C002A8D8A /* cpPinJoint.h */,
+				8D5329C119B2EC8C002A8D8A /* cpPivotJoint.h */,
+				8D5329C219B2EC8C002A8D8A /* cpPolyShape.h */,
+				8D5329C319B2EC8C002A8D8A /* cpRatchetJoint.h */,
+				8D5329C419B2EC8C002A8D8A /* cpRotaryLimitJoint.h */,
+				8D5329C519B2EC8C002A8D8A /* cpShape.h */,
+				8D5329C619B2EC8C002A8D8A /* cpSimpleMotor.h */,
+				8D5329C719B2EC8C002A8D8A /* cpSlideJoint.h */,
+				8D5329C819B2EC8C002A8D8A /* cpSpace.h */,
+				8D5329C919B2EC8C002A8D8A /* cpSpatialIndex.h */,
+				8D5329CA19B2EC8C002A8D8A /* cpTransform.h */,
+				8D5329CB19B2EC8C002A8D8A /* cpVect.h */,
+			);
+			name = chipmunk;
+			sourceTree = "<group>";
+		};
+		8D5329CC19B2EC8C002A8D8A /* src */ = {
+			isa = PBXGroup;
+			children = (
+				8D5329CD19B2EC8C002A8D8A /* chipmunk.c */,
+				8D5329CF19B2EC8C002A8D8A /* cpArbiter.c */,
+				8D5329D119B2EC8C002A8D8A /* cpArray.c */,
+				8D5329D319B2EC8C002A8D8A /* cpBBTree.c */,
+				8D5329D519B2EC8C002A8D8A /* cpBody.c */,
+				8D5329D719B2EC8C002A8D8A /* cpCollision.c */,
+				8D5329D919B2EC8C002A8D8A /* cpConstraint.c */,
+				8D5329DB19B2EC8C002A8D8A /* cpDampedRotarySpring.c */,
+				8D5329DD19B2EC8C002A8D8A /* cpDampedSpring.c */,
+				8D5329DF19B2EC8C002A8D8A /* cpGearJoint.c */,
+				8D5329E119B2EC8C002A8D8A /* cpGrooveJoint.c */,
+				8D5329E319B2EC8C002A8D8A /* cpHashSet.c */,
+				8D5329E519B2EC8C002A8D8A /* cpPinJoint.c */,
+				8D5329E719B2EC8C002A8D8A /* cpPivotJoint.c */,
+				8D5329E919B2EC8C002A8D8A /* cpPolyShape.c */,
+				8D5329EB19B2EC8C002A8D8A /* cpRatchetJoint.c */,
+				8D5329ED19B2EC8C002A8D8A /* cpRotaryLimitJoint.c */,
+				8D5329EF19B2EC8C002A8D8A /* cpShape.c */,
+				8D5329F119B2EC8C002A8D8A /* cpSimpleMotor.c */,
+				8D5329F319B2EC8C002A8D8A /* cpSlideJoint.c */,
+				8D5329F519B2EC8C002A8D8A /* cpSpace.c */,
+				8D5329F719B2EC8C002A8D8A /* cpSpaceComponent.c */,
+				8D5329F919B2EC8C002A8D8A /* cpSpaceDebug.c */,
+				8D5329FB19B2EC8C002A8D8A /* cpSpaceHash.c */,
+				8D5329FD19B2EC8C002A8D8A /* cpSpaceQuery.c */,
+				8D5329FF19B2EC8C002A8D8A /* cpSpaceStep.c */,
+				8D532A0119B2EC8C002A8D8A /* cpSpatialIndex.c */,
+				8D532A0319B2EC8C002A8D8A /* cpSweep1D.c */,
+				8D532A0519B2EC8C002A8D8A /* prime.h */,
+			);
+			name = src;
+			sourceTree = "<group>";
+		};
+		8D532A0619B2EC8C002A8D8A /* objectivec */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A0719B2EC8C002A8D8A /* include */,
+				8D532A1019B2EC8C002A8D8A /* src */,
+			);
+			name = objectivec;
+			sourceTree = "<group>";
+		};
+		8D532A0719B2EC8C002A8D8A /* include */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A0819B2EC8C002A8D8A /* ObjectiveChipmunk */,
+			);
+			name = include;
+			sourceTree = "<group>";
+		};
+		8D532A0819B2EC8C002A8D8A /* ObjectiveChipmunk */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A0919B2EC8C002A8D8A /* ChipmunkBody.h */,
+				8D532A0A19B2EC8C002A8D8A /* ChipmunkConstraint.h */,
+				8D532A0B19B2EC8C002A8D8A /* ChipmunkExtras.h */,
+				8D532A0C19B2EC8C002A8D8A /* ChipmunkMultiGrab.h */,
+				8D532A0D19B2EC8C002A8D8A /* ChipmunkShape.h */,
+				8D532A0E19B2EC8C002A8D8A /* ChipmunkSpace.h */,
+				8D532A0F19B2EC8C002A8D8A /* ObjectiveChipmunk.h */,
+			);
+			name = ObjectiveChipmunk;
+			sourceTree = "<group>";
+		};
+		8D532A1019B2EC8C002A8D8A /* src */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A1119B2EC8C002A8D8A /* ChipmunkBody.m */,
+				8D532A1319B2EC8C002A8D8A /* ChipmunkConstraint.m */,
+				8D532A1519B2EC8C002A8D8A /* ChipmunkMultiGrab.m */,
+				8D532A1719B2EC8C002A8D8A /* ChipmunkShape.m */,
+				8D532A1919B2EC8C002A8D8A /* ChipmunkSpace.m */,
+			);
+			name = src;
+			sourceTree = "<group>";
+		};
+		8D532A1D19B2EC8C002A8D8A /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A1E19B2EC8C002A8D8A /* Prefix.pch */,
+				8D532A1F19B2EC8C002A8D8A /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		8D532A2119B2EC8C002A8D8A /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A2219B2EC8C002A8D8A /* AppDelegate.h */,
+				8D532A2319B2EC8C002A8D8A /* AppDelegate.m */,
+				8D532A2519B2EC8C002A8D8A /* HelloWorldScene.h */,
+				8D532A2619B2EC8C002A8D8A /* HelloWorldScene.m */,
+				8D532A2819B2EC8C002A8D8A /* IntroScene.h */,
+				8D532A2919B2EC8C002A8D8A /* IntroScene.m */,
+				8D532A3319B2ECCA002A8D8A /* GamePlayScene.h */,
+				8D532A3419B2ECCA002A8D8A /* GamePlayScene.m */,
+				8D3660BD19B2F5E8002F7898 /* CustomSprite.h */,
+				8D3660BE19B2F5E8002F7898 /* CustomSprite.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		8D532A3619B2EDF0002A8D8A /* game */ = {
+			isa = PBXGroup;
+			children = (
+				8D532A3719B2EDF0002A8D8A /* background-music-aac.caf */,
+				8D532A3819B2EDF0002A8D8A /* bg.jpg */,
+				8D532A3919B2EDF0002A8D8A /* bg2-hd.png */,
+				8D532A3A19B2EDF0002A8D8A /* bg3-hd.jpg */,
+				8D532A3B19B2EDF0002A8D8A /* Hero-hd.png */,
+				8D532A3C19B2EDF0002A8D8A /* monster-hd.png */,
+				8D532A3D19B2EDF0002A8D8A /* monster.png */,
+				8D532A3E19B2EDF0002A8D8A /* pew-pew-lei.caf */,
+				8D532A3F19B2EDF0002A8D8A /* player-hd.png */,
+				8D532A4019B2EDF0002A8D8A /* player.png */,
+				8D532A4119B2EDF0002A8D8A /* projectile-hd.png */,
+				8D532A4219B2EDF0002A8D8A /* projectile.png */,
+			);
+			path = game;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D5327A419B2EC87002A8D8A /* cc2d3_ruTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D532A3019B2EC8C002A8D8A /* Build configuration list for PBXNativeTarget "cc2d3_ruTest" */;
+			buildPhases = (
+				8D5327A119B2EC87002A8D8A /* Sources */,
+				8D5327A219B2EC87002A8D8A /* Frameworks */,
+				8D5327A319B2EC87002A8D8A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8D5327C019B2EC88002A8D8A /* PBXTargetDependency */,
+			);
+			name = cc2d3_ruTest;
+			productName = cc2d3_ruTest;
+			productReference = 8D5327A519B2EC88002A8D8A /* cc2d3_ruTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8D5327BD19B2EC88002A8D8A /* ObjectiveChipmunk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8D532A2D19B2EC8C002A8D8A /* Build configuration list for PBXNativeTarget "ObjectiveChipmunk" */;
+			buildPhases = (
+				8D5327BC19B2EC88002A8D8A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ObjectiveChipmunk;
+			productName = ObjectiveChipmunk;
+			productReference = 8D5327BE19B2EC88002A8D8A /* libObjectiveChipmunk.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8D53279D19B2EC87002A8D8A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0500;
+				ORGANIZATIONNAME = "siddharth shekar";
+			};
+			buildConfigurationList = 8D5327A019B2EC87002A8D8A /* Build configuration list for PBXProject "cc2d3_ruTest" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 8D53279C19B2EC87002A8D8A;
+			productRefGroup = 8D5327A619B2EC88002A8D8A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D5327A419B2EC87002A8D8A /* cc2d3_ruTest */,
+				8D5327BD19B2EC88002A8D8A /* ObjectiveChipmunk */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D5327A319B2EC87002A8D8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D532A4719B2EDF0002A8D8A /* Hero-hd.png in Resources */,
+				8D5327C719B2EC88002A8D8A /* Default@2x.png in Resources */,
+				8D5327DA19B2EC88002A8D8A /* Icon-120.png in Resources */,
+				8D5327D019B2EC88002A8D8A /* Icon@2x.png in Resources */,
+				8D5327E219B2EC88002A8D8A /* Icon-Small@2x.png in Resources */,
+				8D5327D419B2EC88002A8D8A /* Icon-72@2x.png in Resources */,
+				8D5327C519B2EC88002A8D8A /* Default.png in Resources */,
+				8D5327CE19B2EC88002A8D8A /* Icon.png in Resources */,
+				8D532A4E19B2EDF0002A8D8A /* projectile.png in Resources */,
+				8D5327DC19B2EC88002A8D8A /* Icon-iPad-Spotlight-iOS7@2x.png in Resources */,
+				8D532A4319B2EDF0002A8D8A /* background-music-aac.caf in Resources */,
+				8D532A4C19B2EDF0002A8D8A /* player.png in Resources */,
+				8D5327CB19B2EC88002A8D8A /* Default-Landscape~ipad.png in Resources */,
+				8D5327E019B2EC88002A8D8A /* Icon-Small.png in Resources */,
+				8D5327DE19B2EC88002A8D8A /* Icon-Small-50.png in Resources */,
+				8D532A1C19B2EC8C002A8D8A /* LICENSE_Chipmunk.txt in Resources */,
+				8D532A4D19B2EDF0002A8D8A /* projectile-hd.png in Resources */,
+				8D5327D219B2EC88002A8D8A /* Icon-72.png in Resources */,
+				8D5329AE19B2EC8C002A8D8A /* LICENSE_CCBReader.txt in Resources */,
+				8D53291E19B2EC8A002A8D8A /* LICENSE_cocos2d.txt in Resources */,
+				8D5327C919B2EC88002A8D8A /* Default-568h@2x.png in Resources */,
+				8D532A4819B2EDF0002A8D8A /* monster-hd.png in Resources */,
+				8D532A4B19B2EDF0002A8D8A /* player-hd.png in Resources */,
+				8D5327E919B2EC88002A8D8A /* iTunesArtwork in Resources */,
+				8D5327E419B2EC88002A8D8A /* Icon-Spotlight-iOS7.png in Resources */,
+				8D5327D819B2EC88002A8D8A /* Icon-76@2x.png in Resources */,
+				8D532A4919B2EDF0002A8D8A /* monster.png in Resources */,
+				8D532A4A19B2EDF0002A8D8A /* pew-pew-lei.caf in Resources */,
+				8D5327E619B2EC88002A8D8A /* Icon-Spotlight-iOS7@2x.png in Resources */,
+				8D5327D619B2EC88002A8D8A /* Icon-76.png in Resources */,
+				8D532A4419B2EDF0002A8D8A /* bg.jpg in Resources */,
+				8D5327EB19B2EC88002A8D8A /* iTunesArtwork@2x in Resources */,
+				8D532A4619B2EDF0002A8D8A /* bg3-hd.jpg in Resources */,
+				8D532A4519B2EDF0002A8D8A /* bg2-hd.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D5327A119B2EC87002A8D8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D53298919B2EC8B002A8D8A /* CCScrollView.m in Sources */,
+				8D53292419B2EC8A002A8D8A /* OALAction.m in Sources */,
+				8D5328C019B2EC89002A8D8A /* CCTexturePVR.m in Sources */,
+				8D5329A119B2EC8B002A8D8A /* CCBReader.m in Sources */,
+				8D53294019B2EC8A002A8D8A /* ALBuffer.m in Sources */,
+				8D53294619B2EC8A002A8D8A /* ALChannelSource.m in Sources */,
+				8D53296919B2EC8A002A8D8A /* IOSVersion.m in Sources */,
+				8D53294F19B2EC8A002A8D8A /* ALListener.m in Sources */,
+				8D5328EF19B2EC89002A8D8A /* CCGLView.m in Sources */,
+				8D5328E219B2EC89002A8D8A /* CCGLView.m in Sources */,
+				8D53293A19B2EC8A002A8D8A /* OALSimpleAudio.m in Sources */,
+				8D5328A219B2EC89002A8D8A /* CCScene.m in Sources */,
+				8D5328CA19B2EC89002A8D8A /* CCTiledMapObjectGroup.m in Sources */,
+				8D53291C19B2EC8A002A8D8A /* ZipUtils.m in Sources */,
+				8D53281C19B2EC88002A8D8A /* CCCache.m in Sources */,
+				8D53297519B2EC8A002A8D8A /* OALAudioFile.m in Sources */,
+				8D53284C19B2EC88002A8D8A /* CCDrawNode.m in Sources */,
+				8D53293719B2EC8A002A8D8A /* OALAudioTracks.m in Sources */,
+				8D53280319B2EC88002A8D8A /* CCEffectColor.m in Sources */,
+				8D5327FD19B2EC88002A8D8A /* CCEffect.m in Sources */,
+				8D53299B19B2EC8B002A8D8A /* CCBAnimationManager.m in Sources */,
+				8D53290919B2EC8A002A8D8A /* CCVertex.m in Sources */,
+				8D532A2719B2EC8C002A8D8A /* HelloWorldScene.m in Sources */,
+				8D53283D19B2EC88002A8D8A /* CCAnimationCache.m in Sources */,
+				8D5328F719B2EC89002A8D8A /* base64.c in Sources */,
+				8D53288019B2EC89002A8D8A /* CCParticleSystemBase.m in Sources */,
+				8D5328E519B2EC89002A8D8A /* UITouch+CC.m in Sources */,
+				8D53297F19B2EC8A002A8D8A /* CCButton.m in Sources */,
+				8D53287119B2EC89002A8D8A /* CCParallaxNode.m in Sources */,
+				8D53290419B2EC8A002A8D8A /* ccUtils.c in Sources */,
+				8D53286119B2EC89002A8D8A /* CCLayoutBox.m in Sources */,
+				8D5328BA19B2EC89002A8D8A /* CCTexture.m in Sources */,
+				8D53290C19B2EC8A002A8D8A /* CGPointExtension.m in Sources */,
+				8D53283619B2EC88002A8D8A /* CCActionTween.m in Sources */,
+				8D53299819B2EC8B002A8D8A /* CCAnimationManager.m in Sources */,
+				8D53286D19B2EC89002A8D8A /* CCNode+Debug.m in Sources */,
+				8D53280B19B2EC88002A8D8A /* CCEffectNode.m in Sources */,
+				8D53288519B2EC89002A8D8A /* CCPhysicsBody.m in Sources */,
+				8D5328F519B2EC89002A8D8A /* NSEvent+CC.m in Sources */,
+				8D53294C19B2EC8A002A8D8A /* ALDevice.m in Sources */,
+				8D53291219B2EC8A002A8D8A /* NSThread+performBlock.m in Sources */,
+				8D5328AF19B2EC89002A8D8A /* CCSpriteBatchNode.m in Sources */,
+				8D5327FF19B2EC88002A8D8A /* CCEffectBrightness.m in Sources */,
+				8D53293419B2EC8A002A8D8A /* OALAudioTrackNotifications.m in Sources */,
+				8D5328FB19B2EC89002A8D8A /* CCFileUtils.m in Sources */,
+				8D53282019B2EC88002A8D8A /* CCAction.m in Sources */,
+				8D53295A19B2EC8A002A8D8A /* ALWrapper.m in Sources */,
+				8D5329A419B2EC8C002A8D8A /* CCBsequence.m in Sources */,
+				8D53298F19B2EC8B002A8D8A /* CCTableView.m in Sources */,
+				8D53285E19B2EC89002A8D8A /* CCLayout.m in Sources */,
+				8D53288E19B2EC89002A8D8A /* CCPhysicsShape.m in Sources */,
+				8D53281419B2EC88002A8D8A /* CCRenderer.m in Sources */,
+				8D5328A919B2EC89002A8D8A /* CCSprite.m in Sources */,
+				8D53293119B2EC8A002A8D8A /* OALAudioTrack.m in Sources */,
+				8D53297219B2EC8A002A8D8A /* NSMutableDictionary+WeakReferences.m in Sources */,
+				8D53283019B2EC88002A8D8A /* CCActionManager.m in Sources */,
+				8D53289219B2EC89002A8D8A /* CCProgressNode.m in Sources */,
+				8D53289E19B2EC89002A8D8A /* CCResponderManager.m in Sources */,
+				8D5328D019B2EC89002A8D8A /* CCTransition.m in Sources */,
+				8D53292719B2EC8A002A8D8A /* OALActionManager.m in Sources */,
+				8D53288B19B2EC89002A8D8A /* CCPhysicsNode.m in Sources */,
+				8D53292D19B2EC8A002A8D8A /* OALUtilityActions.m in Sources */,
+				8D53286519B2EC89002A8D8A /* CCMotionStreak.m in Sources */,
+				8D53296F19B2EC8A002A8D8A /* NSMutableArray+WeakReferences.m in Sources */,
+				8D53295D19B2EC8A002A8D8A /* OpenALManager.m in Sources */,
+				8D5328CD19B2EC89002A8D8A /* CCTMXXMLParser.m in Sources */,
+				8D53290219B2EC8A002A8D8A /* CCProfiling.m in Sources */,
+				8D53296419B2EC8A002A8D8A /* OALSuspendHandler.m in Sources */,
+				8D53299219B2EC8B002A8D8A /* CCTextField.m in Sources */,
+				8D53286A19B2EC89002A8D8A /* CCNode.m in Sources */,
+				8D5329AA19B2EC8C002A8D8A /* CCBLocalizationManager.m in Sources */,
+				8D53288819B2EC89002A8D8A /* CCPhysicsJoint.m in Sources */,
+				8D5328BD19B2EC89002A8D8A /* CCTextureCache.m in Sources */,
+				8D53280119B2EC88002A8D8A /* CCEffectContrast.m in Sources */,
+				8D53298C19B2EC8B002A8D8A /* CCSlider.m in Sources */,
+				8D53280919B2EC88002A8D8A /* CCEffectPixellate.m in Sources */,
+				8D5329A719B2EC8C002A8D8A /* CCBSequenceProperty.m in Sources */,
+				8D53285719B2EC89002A8D8A /* CCLabelTTF.m in Sources */,
+				8D53295619B2EC8A002A8D8A /* ALSource.m in Sources */,
+				8D53297919B2EC8A002A8D8A /* OALTools.m in Sources */,
+				8D5328D419B2EC89002A8D8A /* cocos2d.m in Sources */,
+				8D5328AC19B2EC89002A8D8A /* CCSprite9Slice.m in Sources */,
+				8D5328EC19B2EC89002A8D8A /* CCDirectorMac.m in Sources */,
+				8D53298219B2EC8A002A8D8A /* CCControl.m in Sources */,
+				8D53287C19B2EC89002A8D8A /* CCParticleSystem.m in Sources */,
+				8D53287819B2EC89002A8D8A /* CCParticleExamples.m in Sources */,
+				8D53284419B2EC88002A8D8A /* CCConfiguration.m in Sources */,
+				8D53294919B2EC8A002A8D8A /* ALContext.m in Sources */,
+				8D53282319B2EC88002A8D8A /* CCActionCatmullRom.m in Sources */,
+				8D5328B519B2EC89002A8D8A /* CCSpriteFrameCache.m in Sources */,
+				8D53284019B2EC88002A8D8A /* CCClippingNode.m in Sources */,
+				8D53296B19B2EC8A002A8D8A /* mach_timing.c in Sources */,
+				8D5328A519B2EC89002A8D8A /* CCScheduler.m in Sources */,
+				8D5328C319B2EC89002A8D8A /* CCTiledMap.m in Sources */,
+				8D53280519B2EC88002A8D8A /* CCEffectColorPulse.m in Sources */,
+				8D53289B19B2EC89002A8D8A /* CCResponder.m in Sources */,
+				8D53289719B2EC89002A8D8A /* CCRenderTexture.m in Sources */,
+				8D53284F19B2EC88002A8D8A /* ccFPSImages.m in Sources */,
+				8D53296119B2EC8A002A8D8A /* OALAudioSession.m in Sources */,
+				8D3660BF19B2F5E8002F7898 /* CustomSprite.m in Sources */,
+				8D5328F219B2EC89002A8D8A /* CCWindow.m in Sources */,
+				8D5328B219B2EC89002A8D8A /* CCSpriteFrame.m in Sources */,
+				8D5328DE19B2EC89002A8D8A /* CCES2Renderer.m in Sources */,
+				8D53283319B2EC88002A8D8A /* CCActionProgressTimer.m in Sources */,
+				8D53291619B2EC8A002A8D8A /* TGAlib.m in Sources */,
+				8D53282919B2EC88002A8D8A /* CCActionInstant.m in Sources */,
+				8D53282C19B2EC88002A8D8A /* CCActionInterval.m in Sources */,
+				8D53285A19B2EC89002A8D8A /* CCNodeColor.m in Sources */,
+				8D5328E819B2EC89002A8D8A /* CCAppDelegate.m in Sources */,
+				8D53284819B2EC88002A8D8A /* CCDirector.m in Sources */,
+				8D53282619B2EC88002A8D8A /* CCActionEase.m in Sources */,
+				8D53280719B2EC88002A8D8A /* CCEffectGlow.m in Sources */,
+				8D53295319B2EC8A002A8D8A /* ALSoundSourcePool.m in Sources */,
+				8D53299E19B2EC8B002A8D8A /* CCBKeyframe.m in Sources */,
+				8D53285419B2EC89002A8D8A /* CCLabelBMFont.m in Sources */,
+				8D53294319B2EC8A002A8D8A /* ALCaptureDevice.m in Sources */,
+				8D5328C719B2EC89002A8D8A /* CCTiledMapLayer.m in Sources */,
+				8D53280F19B2EC88002A8D8A /* CCEffectTexture.m in Sources */,
+				8D5328FE19B2EC8A002A8D8A /* CCColor.m in Sources */,
+				8D53281819B2EC88002A8D8A /* CCShader.m in Sources */,
+				8D53283A19B2EC88002A8D8A /* CCAnimation.m in Sources */,
+				8D53298619B2EC8B002A8D8A /* CCControlTextureFactory.m in Sources */,
+				8D53292A19B2EC8A002A8D8A /* OALAudioActions.m in Sources */,
+				8D532A3519B2ECCA002A8D8A /* GamePlayScene.m in Sources */,
+				8D532A2419B2EC8C002A8D8A /* AppDelegate.m in Sources */,
+				8D5328DB19B2EC89002A8D8A /* CCDirectorIOS.m in Sources */,
+				8D53287519B2EC89002A8D8A /* CCParticleBatchNode.m in Sources */,
+				8D53290F19B2EC8A002A8D8A /* NSAttributedString+CCAdditions.m in Sources */,
+				8D532A2019B2EC8C002A8D8A /* main.m in Sources */,
+				8D532A2A19B2EC8C002A8D8A /* IntroScene.m in Sources */,
+				8D53280D19B2EC88002A8D8A /* CCEffectStack.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D5327BC19B2EC88002A8D8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5329FE19B2EC8C002A8D8A /* cpSpaceQuery.c in Sources */,
+				8D5329F019B2EC8C002A8D8A /* cpShape.c in Sources */,
+				8D5329EA19B2EC8C002A8D8A /* cpPolyShape.c in Sources */,
+				8D5329F219B2EC8C002A8D8A /* cpSimpleMotor.c in Sources */,
+				8D5329E619B2EC8C002A8D8A /* cpPinJoint.c in Sources */,
+				8D5329D219B2EC8C002A8D8A /* cpArray.c in Sources */,
+				8D5329EC19B2EC8C002A8D8A /* cpRatchetJoint.c in Sources */,
+				8D5329F619B2EC8C002A8D8A /* cpSpace.c in Sources */,
+				8D5329DC19B2EC8C002A8D8A /* cpDampedRotarySpring.c in Sources */,
+				8D5329DE19B2EC8C002A8D8A /* cpDampedSpring.c in Sources */,
+				8D5329FC19B2EC8C002A8D8A /* cpSpaceHash.c in Sources */,
+				8D5329F819B2EC8C002A8D8A /* cpSpaceComponent.c in Sources */,
+				8D532A0419B2EC8C002A8D8A /* cpSweep1D.c in Sources */,
+				8D5329E419B2EC8C002A8D8A /* cpHashSet.c in Sources */,
+				8D532A0019B2EC8C002A8D8A /* cpSpaceStep.c in Sources */,
+				8D5329D019B2EC8C002A8D8A /* cpArbiter.c in Sources */,
+				8D5329FA19B2EC8C002A8D8A /* cpSpaceDebug.c in Sources */,
+				8D5329DA19B2EC8C002A8D8A /* cpConstraint.c in Sources */,
+				8D5329D419B2EC8C002A8D8A /* cpBBTree.c in Sources */,
+				8D5329EE19B2EC8C002A8D8A /* cpRotaryLimitJoint.c in Sources */,
+				8D532A1A19B2EC8C002A8D8A /* ChipmunkSpace.m in Sources */,
+				8D5329E819B2EC8C002A8D8A /* cpPivotJoint.c in Sources */,
+				8D5329D819B2EC8C002A8D8A /* cpCollision.c in Sources */,
+				8D532A1219B2EC8C002A8D8A /* ChipmunkBody.m in Sources */,
+				8D5329D619B2EC8C002A8D8A /* cpBody.c in Sources */,
+				8D532A1619B2EC8C002A8D8A /* ChipmunkMultiGrab.m in Sources */,
+				8D5329E019B2EC8C002A8D8A /* cpGearJoint.c in Sources */,
+				8D532A1819B2EC8C002A8D8A /* ChipmunkShape.m in Sources */,
+				8D5329E219B2EC8C002A8D8A /* cpGrooveJoint.c in Sources */,
+				8D5329CE19B2EC8C002A8D8A /* chipmunk.c in Sources */,
+				8D5329F419B2EC8C002A8D8A /* cpSlideJoint.c in Sources */,
+				8D532A0219B2EC8C002A8D8A /* cpSpatialIndex.c in Sources */,
+				8D532A1419B2EC8C002A8D8A /* ChipmunkConstraint.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8D5327C019B2EC88002A8D8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D5327BD19B2EC88002A8D8A /* ObjectiveChipmunk */;
+			targetProxy = 8D5327BF19B2EC88002A8D8A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8D532A2B19B2EC8C002A8D8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					DEBUG,
+					"COCOS2D_DEBUG=1",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8D532A2C19B2EC8C002A8D8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					NDEBUG,
+					"NS_BLOCK_ASSERTIONS=1",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8D532A2E19B2EC8C002A8D8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_ARC = NO;
+				EXECUTABLE_EXTENSION = a;
+				EXECUTABLE_PREFIX = lib;
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/chipmunk/include\"",
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/objectivec/include\"",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		8D532A2F19B2EC8C002A8D8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_ARC = NO;
+				EXECUTABLE_EXTENSION = a;
+				EXECUTABLE_PREFIX = lib;
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/chipmunk/include\"",
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/objectivec/include\"",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		8D532A3119B2EC8C002A8D8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "cc2d3_ruTest/Supporting Files/Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/chipmunk/include\"",
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/objectivec/include\"",
+				);
+				INFOPLIST_FILE = cc2d3_ruTest/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				OTHER_LDFLAGS = (
+					"-lz",
+					"-lsqlite3",
+					"-ObjC",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		8D532A3219B2EC8C002A8D8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				COPY_PHASE_STRIP = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "cc2d3_ruTest/Supporting Files/Prefix.pch";
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/chipmunk/include\"",
+					"\"$(SRCROOT)/$(PROJECT_NAME)/Libraries/Chipmunk/objectivec/include\"",
+				);
+				INFOPLIST_FILE = cc2d3_ruTest/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				OTHER_LDFLAGS = (
+					"-lz",
+					"-lsqlite3",
+					"-ObjC",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8D5327A019B2EC87002A8D8A /* Build configuration list for PBXProject "cc2d3_ruTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D532A2B19B2EC8C002A8D8A /* Debug */,
+				8D532A2C19B2EC8C002A8D8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8D532A2D19B2EC8C002A8D8A /* Build configuration list for PBXNativeTarget "ObjectiveChipmunk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D532A2E19B2EC8C002A8D8A /* Debug */,
+				8D532A2F19B2EC8C002A8D8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8D532A3019B2EC8C002A8D8A /* Build configuration list for PBXNativeTarget "cc2d3_ruTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D532A3119B2EC8C002A8D8A /* Debug */,
+				8D532A3219B2EC8C002A8D8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8D53279D19B2EC87002A8D8A /* Project object */;
+}
