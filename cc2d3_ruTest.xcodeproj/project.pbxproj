@@ -216,6 +216,7 @@
 		8D532A4C19B2EDF0002A8D8A /* player.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A4019B2EDF0002A8D8A /* player.png */; };
 		8D532A4D19B2EDF0002A8D8A /* projectile-hd.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A4119B2EDF0002A8D8A /* projectile-hd.png */; };
 		8D532A4E19B2EDF0002A8D8A /* projectile.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D532A4219B2EDF0002A8D8A /* projectile.png */; };
+		8DC9512E19B416210012B499 /* SpnningSprite.m in Sources */ = {isa = PBXBuildFile; fileRef = 8DC9512D19B416210012B499 /* SpnningSprite.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -643,6 +644,8 @@
 		8D532A4019B2EDF0002A8D8A /* player.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player.png; sourceTree = "<group>"; };
 		8D532A4119B2EDF0002A8D8A /* projectile-hd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "projectile-hd.png"; sourceTree = "<group>"; };
 		8D532A4219B2EDF0002A8D8A /* projectile.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = projectile.png; sourceTree = "<group>"; };
+		8DC9512C19B416210012B499 /* SpnningSprite.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SpnningSprite.h; path = Classes/SpnningSprite.h; sourceTree = "<group>"; };
+		8DC9512D19B416210012B499 /* SpnningSprite.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SpnningSprite.m; path = Classes/SpnningSprite.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1464,6 +1467,8 @@
 				8D532A3419B2ECCA002A8D8A /* GamePlayScene.m */,
 				8D3660BD19B2F5E8002F7898 /* CustomSprite.h */,
 				8D3660BE19B2F5E8002F7898 /* CustomSprite.m */,
+				8DC9512C19B416210012B499 /* SpnningSprite.h */,
+				8DC9512D19B416210012B499 /* SpnningSprite.m */,
 			);
 			name = Classes;
 			sourceTree = "<group>";
@@ -1685,6 +1690,7 @@
 				8D53298219B2EC8A002A8D8A /* CCControl.m in Sources */,
 				8D53287C19B2EC89002A8D8A /* CCParticleSystem.m in Sources */,
 				8D53287819B2EC89002A8D8A /* CCParticleExamples.m in Sources */,
+				8DC9512E19B416210012B499 /* SpnningSprite.m in Sources */,
 				8D53284419B2EC88002A8D8A /* CCConfiguration.m in Sources */,
 				8D53294919B2EC8A002A8D8A /* ALContext.m in Sources */,
 				8D53282319B2EC88002A8D8A /* CCActionCatmullRom.m in Sources */,

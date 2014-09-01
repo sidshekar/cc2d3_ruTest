@@ -8,6 +8,7 @@
 
 #import "GamePlayScene.h"
 #import "CustomSprite.h"
+#import "SpnningSprite.h"
 
 @implementation GamePlayScene
 
@@ -51,6 +52,13 @@
     [self addChild:monster2];
     
     
+    SpnningSprite* spinSprite = [[SpnningSprite alloc]initWithImage:@"Hero-hd.png"
+                                                     Position:ccp(self.contentSize.width * 0.25, self.contentSize.height * 0.25)
+                                                             Radiud: 100.0f];
+    
+    [self addChild:spinSprite];
+    
+    
     [_images addObject:hero];
     [_images addObject:monster];
     
@@ -62,7 +70,7 @@
 
     for(CustomSprite* sprite in _images){
     
-        CCLOG(@"name: %@, position(%f, %f)",sprite.name, sprite.position.x, sprite.position.y);
+        //CCLOG(@"name: %@, position(%f, %f)",sprite.name, sprite.position.x, sprite.position.y);
     }
 }
 
